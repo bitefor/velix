@@ -1,0 +1,9 @@
+{
+  "tag": "v1306h51",
+  "version": "v1306h51",
+  "asset": "xr1710g-velix-v1306h51.itb",
+  "url": "https://github.com/bitefor/velix/releases/download/v1306h51/xr1710g-velix-v1306h51.itb",
+  "size": 81154659,
+  "sha256": "2de08889b31ee0eb9d21f3c250578faf16edb5399ee58c975a09b7bbcb45fd63",
+  "notes": "VELIX v1306h51：修复操作模式卡死、OpenClash 安装卡住，并启用在 GitHub Releases 在线升级。"
+}
