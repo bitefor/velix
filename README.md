@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/velix-wordmark.svg" width="440" alt="VELIX">
+<img src="assets/velix-logo.svg" width="440" alt="VELIX">
 
 ### 让网络，保持秩序。
 
