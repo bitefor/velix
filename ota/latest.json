@@ -1,10 +1,10 @@
 {
-  "tag": "v1306h71",
-  "version": "v1306h71",
-  "asset": "xr1710g-velix-v1306h71.itb",
-  "url": "https://github.com/bitefor/velix/releases/download/v1306h71/xr1710g-velix-v1306h71.itb",
+  "tag": "v1306h72",
+  "version": "v1306h72",
+  "asset": "xr1710g-velix-v1306h72.itb",
+  "url": "https://github.com/bitefor/velix/releases/download/v1306h72/xr1710g-velix-v1306h72.itb",
   "size": 81264640,
-  "sha256": "0eb0e16874589cfce1657bef1cf813d2e19c32e20405e2b146197622cfc45bfb",
+  "sha256": "0ae41777b1fd918bfcbf8fcad87e0034471918b8df61a17a337bf53cdb0a568a",
   "keyid": "velix-rel-1",
-  "notes": "VELIX v1306h71：修复 5GHz 开启 160MHz 后频道带宽 auto 跳成 160 的问题；包含 h70 的 MAC/漫游修复与 h69/h68 修复。"
+  "notes": "VELIX v1306h72：SER/MCS/NSS 进健康评分与拓扑，新增 RF 数据模块与统一错误码，i18n 分模块和 aria 基线。"
 }
