@@ -1,9 +1,10 @@
 {
-  "tag": "v1306h60",
-  "version": "v1306h60",
-  "asset": "xr1710g-velix-v1306h60.itb",
-  "url": "https://github.com/bitefor/velix/releases/download/v1306h60/xr1710g-velix-v1306h60.itb",
-  "size": 81121891,
-  "sha256": "9a198b8edde21dd4fba383b32e2a18ae683af1bc878a9dd51928a95b0ea5a828",
-  "notes": "VELIX v1306h60：启用 vx-net-adv 开机重放 VLAN/端口镜像/Portal/WAN 策略；保留 v1306h59 测速上传与移动端修复。"
+  "tag": "v1306h61",
+  "version": "v1306h61",
+  "asset": "xr1710g-velix-v1306h61.itb",
+  "url": "https://github.com/bitefor/velix/releases/download/v1306h61/xr1710g-velix-v1306h61.itb",
+  "size": 80077411,
+  "sha256": "3ab9386a2f84b6bd3aca0f13e221cbe9d0a14311e498988cce4fea63941e37d4",
+  "keyid": "velix-rel-1",
+  "notes": "VELIX v1306h61：5G U-APSD/FT/TWT 调优；OTA Ed25519 签名；DPI 覆盖率 UI；vx-net-adv 开机重放；FIT 余量提升。"
 }
