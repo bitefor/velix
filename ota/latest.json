@@ -1,10 +1,10 @@
 {
-  "tag": "v1306h70",
-  "version": "v1306h70",
-  "asset": "xr1710g-velix-v1306h70.itb",
-  "url": "https://github.com/bitefor/velix/releases/download/v1306h70/xr1710g-velix-v1306h70.itb",
+  "tag": "v1306h71",
+  "version": "v1306h71",
+  "asset": "xr1710g-velix-v1306h71.itb",
+  "url": "https://github.com/bitefor/velix/releases/download/v1306h71/xr1710g-velix-v1306h71.itb",
   "size": 81264640,
-  "sha256": "63cb334703daf4a1719733a7825f8770cd3d838207e69b2b10a6b6cc844edcc2",
+  "sha256": "0eb0e16874589cfce1657bef1cf813d2e19c32e20405e2b146197622cfc45bfb",
   "keyid": "velix-rel-1",
-  "notes": "VELIX v1306h70：修复克隆机 MAC 差异化被 cron 覆盖、FT over DS 兼容性，并提示 BSSID 需整套更新；包含 h69/h68 修复。"
+  "notes": "VELIX v1306h71：修复 5GHz 开启 160MHz 后频道带宽 auto 跳成 160 的问题；包含 h70 的 MAC/漫游修复与 h69/h68 修复。"
 }
