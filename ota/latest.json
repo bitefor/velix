@@ -1,10 +1,9 @@
 {
-  "tag": "v1306h61",
-  "version": "v1306h61",
-  "asset": "xr1710g-velix-v1306h61.itb",
-  "url": "https://github.com/bitefor/velix/releases/download/v1306h61/xr1710g-velix-v1306h61.itb",
-  "size": 80077411,
-  "sha256": "3ab9386a2f84b6bd3aca0f13e221cbe9d0a14311e498988cce4fea63941e37d4",
-  "keyid": "velix-rel-1",
-  "notes": "VELIX v1306h61：5G U-APSD/FT/TWT 调优；OTA Ed25519 签名；DPI 覆盖率 UI；vx-net-adv 开机重放；FIT 余量提升。"
+  "tag": "v1306h65",
+  "version": "v1306h65",
+  "asset": "xr1710g-velix-v1306h65.itb",
+  "url": "https://github.com/bitefor/velix/releases/download/v1306h65/xr1710g-velix-v1306h65.itb",
+  "size": 80081507,
+  "sha256": "23c401bd3c867fae04bc9fce45221623e5d785a509a165275870d357bda3ead5",
+  "notes": "VELIX v1306h65：设备指纹信号补全、WAN 健康阈值与回切、测速 TTFB、告警确认/静音、Insights 历史、CIDR 策略与 deny 优先；移除云管理。"
 }
