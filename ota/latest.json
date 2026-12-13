@@ -1,10 +1,10 @@
 {
-  "tag": "v1306h66",
-  "version": "v1306h66",
-  "asset": "xr1710g-velix-v1306h66.itb",
-  "url": "https://github.com/bitefor/velix/releases/download/v1306h66/xr1710g-velix-v1306h66.itb",
+  "tag": "v1306h67",
+  "version": "v1306h67",
+  "asset": "xr1710g-velix-v1306h67.itb",
+  "url": "https://github.com/bitefor/velix/releases/download/v1306h67/xr1710g-velix-v1306h67.itb",
   "size": 80081507,
-  "sha256": "c05f84cff21931796f477747b430f329cf130c46727e723033ad677014fe07c9",
+  "sha256": "f48ddea76acfec2392435968bc953869d250a071ca32031696d3f5bfd485eeb0",
   "keyid": "velix-rel-1",
-  "notes": "VELIX v1306h66：修复在线升级在 CDN 缓存窗口内失败的问题，静态清单与签名不匹配时自动切换镜像。"
+  "notes": "VELIX v1306h67：修复 WAN 健康探测开机双实例竞态，并保留在线升级镜像回退修复。"
 }
