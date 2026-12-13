@@ -1,9 +1,9 @@
 {
-  "tag": "v1306h58",
-  "version": "v1306h58",
-  "asset": "xr1710g-velix-v1306h58.itb",
-  "url": "https://github.com/bitefor/velix/releases/download/v1306h58/xr1710g-velix-v1306h58.itb",
-  "size": 81257059,
-  "sha256": "2aeada491adc472eb07076650168be0ea7a951591119fe7dfd84340d7a664b5d",
-  "notes": "VELIX v1306h58：修复 MLO 开关未建立 MLD；新刷机/升级后 5G 自动信道默认排除 DFS；SDN 与有线组网页面优化。"
+  "tag": "v1306h59",
+  "version": "v1306h59",
+  "asset": "xr1710g-velix-v1306h59.itb",
+  "url": "https://github.com/bitefor/velix/releases/download/v1306h59/xr1710g-velix-v1306h59.itb",
+  "size": 81125987,
+  "sha256": "84637e2a05eff86dfe48ead38c6c0fe736215d959695635fa431658256bb12fa",
+  "notes": "VELIX v1306h59：修复测速上传恒为 0；修复 System.asp 移动端左右晃动；保留 MLO/DFS/SDN 修复。"
 }
