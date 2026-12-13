@@ -1,10 +1,10 @@
 {
-  "tag": "v1306h67",
-  "version": "v1306h67",
-  "asset": "xr1710g-velix-v1306h67.itb",
-  "url": "https://github.com/bitefor/velix/releases/download/v1306h67/xr1710g-velix-v1306h67.itb",
+  "tag": "v1306h68",
+  "version": "v1306h68",
+  "asset": "xr1710g-velix-v1306h68.itb",
+  "url": "https://github.com/bitefor/velix/releases/download/v1306h68/xr1710g-velix-v1306h68.itb",
   "size": 81264640,
-  "sha256": "0c9e485c04e4e7512100b77e2f19059a62a98f0102ff4bc7b18c60376a532353",
+  "sha256": "0b39a8fe2b3417331810557b8d78267ab0023c14b7b91c98d686edfd846d4310",
   "keyid": "velix-rel-1",
-  "notes": "VELIX v1306h67：同一镜像同时支持网页后台升级与 U-Boot Recovery；固定 640 LEB，避免 U-Boot 写入缩容。"
+  "notes": "VELIX v1306h68：修复 OUI 数据库截断、10 个 JSON BOM、ACL 尾逗号，以及 vx-fpd / vx-lan-watchdog 双实例；网页与 U-Boot 通用包。"
 }
