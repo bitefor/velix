@@ -1,9 +1,9 @@
 {
-  "tag": "v1306h59",
-  "version": "v1306h59",
-  "asset": "xr1710g-velix-v1306h59.itb",
-  "url": "https://github.com/bitefor/velix/releases/download/v1306h59/xr1710g-velix-v1306h59.itb",
-  "size": 81125987,
-  "sha256": "84637e2a05eff86dfe48ead38c6c0fe736215d959695635fa431658256bb12fa",
-  "notes": "VELIX v1306h59：修复测速上传恒为 0；修复 System.asp 移动端左右晃动；保留 MLO/DFS/SDN 修复。"
+  "tag": "v1306h60",
+  "version": "v1306h60",
+  "asset": "xr1710g-velix-v1306h60.itb",
+  "url": "https://github.com/bitefor/velix/releases/download/v1306h60/xr1710g-velix-v1306h60.itb",
+  "size": 81121891,
+  "sha256": "9a198b8edde21dd4fba383b32e2a18ae683af1bc878a9dd51928a95b0ea5a828",
+  "notes": "VELIX v1306h60：启用 vx-net-adv 开机重放 VLAN/端口镜像/Portal/WAN 策略；保留 v1306h59 测速上传与移动端修复。"
 }
