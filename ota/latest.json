@@ -1,10 +1,10 @@
 {
-  "tag": "v1306h65",
-  "version": "v1306h65",
-  "asset": "xr1710g-velix-v1306h65.itb",
-  "url": "https://github.com/bitefor/velix/releases/download/v1306h65/xr1710g-velix-v1306h65.itb",
+  "tag": "v1306h66",
+  "version": "v1306h66",
+  "asset": "xr1710g-velix-v1306h66.itb",
+  "url": "https://github.com/bitefor/velix/releases/download/v1306h66/xr1710g-velix-v1306h66.itb",
   "size": 80081507,
-  "sha256": "23c401bd3c867fae04bc9fce45221623e5d785a509a165275870d357bda3ead5",
+  "sha256": "c05f84cff21931796f477747b430f329cf130c46727e723033ad677014fe07c9",
   "keyid": "velix-rel-1",
-  "notes": "VELIX v1306h65：设备指纹信号补全、WAN 健康阈值与回切、测速 TTFB、告警确认/静音、Insights 历史、CIDR 策略与 deny 优先；移除云管理。"
+  "notes": "VELIX v1306h66：修复在线升级在 CDN 缓存窗口内失败的问题，静态清单与签名不匹配时自动切换镜像。"
 }
