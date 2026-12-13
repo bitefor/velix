@@ -3,8 +3,8 @@
   "version": "v1306h67",
   "asset": "xr1710g-velix-v1306h67.itb",
   "url": "https://github.com/bitefor/velix/releases/download/v1306h67/xr1710g-velix-v1306h67.itb",
-  "size": 80081507,
-  "sha256": "f48ddea76acfec2392435968bc953869d250a071ca32031696d3f5bfd485eeb0",
+  "size": 81264640,
+  "sha256": "0c9e485c04e4e7512100b77e2f19059a62a98f0102ff4bc7b18c60376a532353",
   "keyid": "velix-rel-1",
-  "notes": "VELIX v1306h67：修复 WAN 健康探测开机双实例竞态，并保留在线升级镜像回退修复。"
+  "notes": "VELIX v1306h67：同一镜像同时支持网页后台升级与 U-Boot Recovery；固定 640 LEB，避免 U-Boot 写入缩容。"
 }
