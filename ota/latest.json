@@ -1,9 +1,9 @@
 {
-  "tag": "v1306h55",
-  "version": "v1306h55",
-  "asset": "xr1710g-velix-v1306h55.itb",
-  "url": "https://github.com/bitefor/velix/releases/download/v1306h55/xr1710g-velix-v1306h55.itb",
-  "size": 81158755,
-  "sha256": "46346942465fd43d2e24ff30476eff2c92762cc5a6ea58941dec3ae5ba3e7996",
-  "notes": "VELIX v1306h55：修复向导/保存失败、操作模式卡死、OpenClash 安装卡住，启动更快，并启用 GitHub 在线升级。"
+  "tag": "v1306h58",
+  "version": "v1306h58",
+  "asset": "xr1710g-velix-v1306h58.itb",
+  "url": "https://github.com/bitefor/velix/releases/download/v1306h58/xr1710g-velix-v1306h58.itb",
+  "size": 81257059,
+  "sha256": "2aeada491adc472eb07076650168be0ea7a951591119fe7dfd84340d7a664b5d",
+  "notes": "VELIX v1306h58：修复 MLO 开关未建立 MLD；新刷机/升级后 5G 自动信道默认排除 DFS；SDN 与有线组网页面优化。"
 }
