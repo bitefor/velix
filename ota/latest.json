@@ -1,10 +1,10 @@
 {
-  "tag": "v1306h69",
-  "version": "v1306h69",
-  "asset": "xr1710g-velix-v1306h69.itb",
-  "url": "https://github.com/bitefor/velix/releases/download/v1306h69/xr1710g-velix-v1306h69.itb",
+  "tag": "v1306h70",
+  "version": "v1306h70",
+  "asset": "xr1710g-velix-v1306h70.itb",
+  "url": "https://github.com/bitefor/velix/releases/download/v1306h70/xr1710g-velix-v1306h70.itb",
   "size": 81264640,
-  "sha256": "7db6166642bfe6a4ebb2d383fd3e5133d57b2d6215831c9fb691aa8365ded46b",
+  "sha256": "63cb334703daf4a1719733a7825f8770cd3d838207e69b2b10a6b6cc844edcc2",
   "keyid": "velix-rel-1",
-  "notes": "VELIX v1306h69：修复升级页“最新版本”显示远端旧清单的问题；包含 h68 的 OUI/JSON/双实例修复；网页与 U-Boot 通用包。"
+  "notes": "VELIX v1306h70：修复克隆机 MAC 差异化被 cron 覆盖、FT over DS 兼容性，并提示 BSSID 需整套更新；包含 h69/h68 修复。"
 }
