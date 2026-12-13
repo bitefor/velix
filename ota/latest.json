@@ -1,10 +1,10 @@
 {
-  "tag": "v1306h73",
-  "version": "v1306h73",
-  "asset": "xr1710g-velix-v1306h73.itb",
-  "url": "https://github.com/bitefor/velix/releases/download/v1306h73/xr1710g-velix-v1306h73.itb",
-  "size": 81264640,
-  "sha256": "e43205e94830cdb80baf50f0239b8d72f82577ceafaf4b0291155f1d7c909043",
-  "keyid": "velix-rel-1",
-  "notes": "VELIX v1306h73：测速统计实验、WAN 3s/60s 窗口与路由表 201、迁移 v2 框架、IPS workers/CPU 亲和/标记门控。"
+  "tag": "v1306h86",
+  "version": "v1306h86",
+  "asset": "xr1710g-velix-v1306h86.itb",
+  "url": "https://github.com/bitefor/velix/releases/download/v1306h86/xr1710g-velix-v1306h86.itb",
+  "size": 80961536,
+  "sha256": "4324aa273d2a7e8a96c148957da5bf444d0a6af5d0481e8c059bf36d813d8bc0",
+  "keyid": "velix-rel-3",
+  "notes": "VELIX v1306h86：修复 OpenClash LuCI 页面布局与资源遮挡；新增 rel-3 OTA 签名轮换；包含 LLDP/图例、规则 Top、开机重放状态等修复。"
 }
