@@ -1,10 +1,10 @@
 {
-  "tag": "v1306h72",
-  "version": "v1306h72",
-  "asset": "xr1710g-velix-v1306h72.itb",
-  "url": "https://github.com/bitefor/velix/releases/download/v1306h72/xr1710g-velix-v1306h72.itb",
+  "tag": "v1306h73",
+  "version": "v1306h73",
+  "asset": "xr1710g-velix-v1306h73.itb",
+  "url": "https://github.com/bitefor/velix/releases/download/v1306h73/xr1710g-velix-v1306h73.itb",
   "size": 81264640,
-  "sha256": "0ae41777b1fd918bfcbf8fcad87e0034471918b8df61a17a337bf53cdb0a568a",
+  "sha256": "e43205e94830cdb80baf50f0239b8d72f82577ceafaf4b0291155f1d7c909043",
   "keyid": "velix-rel-1",
-  "notes": "VELIX v1306h72：SER/MCS/NSS 进健康评分与拓扑，新增 RF 数据模块与统一错误码，i18n 分模块和 aria 基线。"
+  "notes": "VELIX v1306h73：测速统计实验、WAN 3s/60s 窗口与路由表 201、迁移 v2 框架、IPS workers/CPU 亲和/标记门控。"
 }
