@@ -5,5 +5,6 @@
   "url": "https://github.com/bitefor/velix/releases/download/v1306h65/xr1710g-velix-v1306h65.itb",
   "size": 80081507,
   "sha256": "23c401bd3c867fae04bc9fce45221623e5d785a509a165275870d357bda3ead5",
+  "keyid": "velix-rel-1",
   "notes": "VELIX v1306h65：设备指纹信号补全、WAN 健康阈值与回切、测速 TTFB、告警确认/静音、Insights 历史、CIDR 策略与 deny 优先；移除云管理。"
 }
