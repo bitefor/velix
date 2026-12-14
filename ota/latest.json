@@ -1,10 +1,10 @@
 {
-  "tag": "v1306h106",
-  "version": "v1306h106",
-  "asset": "xr1710g-velix-v1306h106.itb",
-  "url": "https://github.com/bitefor/velix/releases/download/v1306h106/xr1710g-velix-v1306h106.itb",
+  "tag": "v1306h107",
+  "version": "v1306h107",
+  "asset": "xr1710g-velix-v1306h107.itb",
+  "url": "https://github.com/bitefor/velix/releases/download/v1306h107/xr1710g-velix-v1306h107.itb",
   "size": 81117184,
-  "sha256": "c0fd1ac3a17242ba027ca41c4961871f569a492571571467d2db9c8e89ced03b",
+  "sha256": "97440430dcf587fc0e4bbfeda0f39db5ee22f8fe185167b532b8bb53dd87ea52",
   "keyid": "velix-rel-3",
-  "notes": "VELIX v1306h106（含 v1306h104→h106 更新）：修复 IPv6 Relay（无 PD）模式下旧前缀残留、前缀变化不刷新及诊断误报；修复双链路 Mesh 桥接冲突导致的周期性抖动，保持有线/无线回程与切换逻辑不变；完善配置应用校验、失败自动回滚、子系统恢复、升级后健康验收与运维历史；补齐相关页面、弹窗、AI 助手与升级页三语显示，修复部分页面英文模式卡顿和状态显示问题。v1306h104 可直接在线 OTA 或网页上传升级。"
+  "notes": "VELIX v1306h107（含 v1306h106→h107 更新）：修复 2.4G 无线模式选择 Wi-Fi 7 后应用设置又被写回 Wi-Fi 6 的问题，切换模式时保留当前带宽；修复在线更新重复点击导致并发下载、长时间停在下载中的问题，同一时间仅允许一个更新任务，下载校验通过后再替换并复用已下载固件；优化镜像选择，慢速或无响应地址会快速跳过。h104/h106 用户可先上传增量包 velix-ota-client-fix-20261215.tar.gz，再在线升级到 v1306h107。"
 }
