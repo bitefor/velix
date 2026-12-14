@@ -1,10 +1,10 @@
 {
-  "tag": "v1306h86",
-  "version": "v1306h86",
-  "asset": "xr1710g-velix-v1306h86.itb",
-  "url": "https://github.com/bitefor/velix/releases/download/v1306h86/xr1710g-velix-v1306h86.itb",
+  "tag": "v1306h87",
+  "version": "v1306h87",
+  "asset": "xr1710g-velix-v1306h87.itb",
+  "url": "https://github.com/bitefor/velix/releases/download/v1306h87/xr1710g-velix-v1306h87.itb",
   "size": 80961536,
-  "sha256": "4324aa273d2a7e8a96c148957da5bf444d0a6af5d0481e8c059bf36d813d8bc0",
+  "sha256": "731b48127fedda674db1ac229c083e83ea353b97598ac963ba4b2dd87bfd4d31",
   "keyid": "velix-rel-3",
-  "notes": "VELIX v1306h86：修复 OpenClash LuCI 页面布局与资源遮挡；新增 rel-3 OTA 签名轮换；包含 LLDP/图例、规则 Top、开机重放状态等修复。"
+  "notes": "VELIX v1306h87：OTA 断网不再误报失败，下载/刷写自动重试并在重启后显示完成；下载与安装串行化。"
 }
