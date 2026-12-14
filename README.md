@@ -107,6 +107,10 @@ VELIX 把 AI、广告拦截、流量归因与安全防护收进同一个系统�
 99278c1fb71c6f2978b126ea92c79746aa1e3502c766c24b1f2c09ebd90e3b70
 ```
 
+> 如果当前是 **v1306h90 / v1306h91 / v1306h92**，且网页整包上传卡在“处理中”：先在同一页面使用“增量更新”上传
+> [`velix-h91-webupload-fix-20261214.tar.gz`](https://github.com/bitefor/velix/releases/download/v1306h104/velix-h91-webupload-fix-20261214.tar.gz)
+> （约 1.8 KB），应用后再上传 v1306h104 整包。
+
 <div align="center">
 
 <a href="https://github.com/bitefor/velix/releases/latest/download/xr1710g-velix-v1306h104.itb">
