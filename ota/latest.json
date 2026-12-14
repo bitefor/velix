@@ -1,10 +1,10 @@
 {
-  "tag": "v1306h87",
-  "version": "v1306h87",
-  "asset": "xr1710g-velix-v1306h87.itb",
-  "url": "https://github.com/bitefor/velix/releases/download/v1306h87/xr1710g-velix-v1306h87.itb",
+  "tag": "v1306h88",
+  "version": "v1306h88",
+  "asset": "xr1710g-velix-v1306h88.itb",
+  "url": "https://github.com/bitefor/velix/releases/download/v1306h88/xr1710g-velix-v1306h88.itb",
   "size": 80961536,
-  "sha256": "731b48127fedda674db1ac229c083e83ea353b97598ac963ba4b2dd87bfd4d31",
+  "sha256": "fa4dceea46e01ee2c8641b8b919c9090f26cccaa385a0c035d45d13fa793569f",
   "keyid": "velix-rel-3",
-  "notes": "VELIX v1306h87：OTA 断网不再误报失败，下载/刷写自动重试并在重启后显示完成；下载与安装串行化。"
+  "notes": "VELIX v1306h88：修复 5G/6G U-APSD 导致的 Wi-Fi 空闲 40-200ms 延迟与丢包；测速 Ping/TTFB 拆分；指纹抓包改为 10s/300s。h86/h87 可 OTA；h85 及更早请手动刷入本包。"
 }
