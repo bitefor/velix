@@ -1,10 +1,10 @@
 {
-  "tag": "v1306h104",
-  "version": "v1306h104",
-  "asset": "xr1710g-velix-v1306h104.itb",
-  "url": "https://github.com/bitefor/velix/releases/download/v1306h104/xr1710g-velix-v1306h104.itb",
-  "size": 80977920,
-  "sha256": "99278c1fb71c6f2978b126ea92c79746aa1e3502c766c24b1f2c09ebd90e3b70",
+  "tag": "v1306h106",
+  "version": "v1306h106",
+  "asset": "xr1710g-velix-v1306h106.itb",
+  "url": "https://github.com/bitefor/velix/releases/download/v1306h106/xr1710g-velix-v1306h106.itb",
+  "size": 81117184,
+  "sha256": "c0fd1ac3a17242ba027ca41c4961871f569a492571571467d2db9c8e89ced03b",
   "keyid": "velix-rel-3",
-  "notes": "VELIX v1306h104（含 v1306h93→h104 更新）：网络拓扑树状/概览/小卡片连线与图例统一（有线青色实线、主路由→射频紫色虚线、射频→终端按强/中/弱/差着色虚线、断开红色虚线），概览取消共用实线，首页小拓扑 Mesh 改走中央缝隙避开 LAN3；修复 6G 自动带宽/信道与 6G 被禁用不可见，纯 AP 限 160MHz、320MHz 仅 Mesh 回传；修复 OpenClash localnetwork 解析、DNS 上游归一化与回环保护，放行 Google Play 域名并解决 Play 无法打开；补齐简中/繁中/英文全页面、弹窗、AI 助手/悬浮球并修复切回中文残留英文。v1306h90+ 可在线 OTA；h90/h91/h92 若网页整包上传卡死，先应用 1.8KB 过渡包 velix-h91-webupload-fix-20261214.tar.gz，再升级。"
+  "notes": "VELIX v1306h106（含 v1306h104→h106 更新）：修复 IPv6 Relay（无 PD）模式下旧前缀残留、前缀变化不刷新及诊断误报；修复双链路 Mesh 桥接冲突导致的周期性抖动，保持有线/无线回程与切换逻辑不变；完善配置应用校验、失败自动回滚、子系统恢复、升级后健康验收与运维历史；补齐相关页面、弹窗、AI 助手与升级页三语显示，修复部分页面英文模式卡顿和状态显示问题。v1306h104 可直接在线 OTA 或网页上传升级。"
 }
