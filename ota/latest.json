@@ -1,10 +1,10 @@
 {
-  "tag": "v1306h88",
-  "version": "v1306h88",
-  "asset": "xr1710g-velix-v1306h88.itb",
-  "url": "https://github.com/bitefor/velix/releases/download/v1306h88/xr1710g-velix-v1306h88.itb",
-  "size": 80961536,
-  "sha256": "fa4dceea46e01ee2c8641b8b919c9090f26cccaa385a0c035d45d13fa793569f",
+  "tag": "v1306h90",
+  "version": "v1306h90",
+  "asset": "xr1710g-velix-v1306h90.itb",
+  "url": "https://github.com/bitefor/velix/releases/download/v1306h90/xr1710g-velix-v1306h90.itb",
+  "size": 80957440,
+  "sha256": "074f910851fc7676dce9ba6b143e9f05a621bf169b20d309b5a18f3abf1f6436",
   "keyid": "velix-rel-3",
-  "notes": "VELIX v1306h88：修复 5G/6G U-APSD 导致的 Wi-Fi 空闲 40-200ms 延迟与丢包；测速 Ping/TTFB 拆分；指纹抓包改为 10s/300s。h86/h87 可 OTA；h85 及更早请手动刷入本包。"
+  "notes": "VELIX v1306h90：Insights 7/30 天历史、RF 2.0 干扰分析、指纹覆盖率与 DHCP/mDNS 信号、DNS 事件驱动分桶、升级后健康验收、API 读写；事件持久化、蜜罐/VX_ALLOW 入口、STP 16 档、全局搜索广告规则；新增 IPv6 连通性守护（缺默认路由/无 PD 自动修复）；修复在线下载误报「不是有效的 FIT 固件」。h86+ 可 OTA，h85 及更早请手动刷入。"
 }
