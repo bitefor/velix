@@ -1,10 +1,10 @@
 {
-  "tag": "v1306h90",
-  "version": "v1306h90",
-  "asset": "xr1710g-velix-v1306h90.itb",
-  "url": "https://github.com/bitefor/velix/releases/download/v1306h90/xr1710g-velix-v1306h90.itb",
+  "tag": "v1306h91",
+  "version": "v1306h91",
+  "asset": "xr1710g-velix-v1306h91.itb",
+  "url": "https://github.com/bitefor/velix/releases/download/v1306h91/xr1710g-velix-v1306h91.itb",
   "size": 80957440,
-  "sha256": "074f910851fc7676dce9ba6b143e9f05a621bf169b20d309b5a18f3abf1f6436",
+  "sha256": "5904e464e80daf2e7ad07743c1cf7d1d028a312d8bc0f0079fa6de83c333a806",
   "keyid": "velix-rel-3",
-  "notes": "VELIX v1306h90：Insights 7/30 天历史、RF 2.0 干扰分析、指纹覆盖率与 DHCP/mDNS 信号、DNS 事件驱动分桶、升级后健康验收、API 读写；事件持久化、蜜罐/VX_ALLOW 入口、STP 16 档、全局搜索广告规则；新增 IPv6 连通性守护（缺默认路由/无 PD 自动修复）；修复在线下载误报「不是有效的 FIT 固件」。重要：h89 及更早（含 h88）的 OTA 客户端仍依赖 od，缺少 od 的机器无法 OTA 到 h90，请手动刷入一次；h90 起可正常 OTA。"
+  "notes": "VELIX v1306h91：IPv6 守护收紧（仅单 WAN/无策略路由补默认路由，relay 每次开机最多 2 次）、IPv6 页面端口说明；保留 h90 全部修复。h90+ 可 OTA；h89 及更早（含 h88）请手动刷入一次。"
 }
