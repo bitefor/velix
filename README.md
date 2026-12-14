@@ -8,12 +8,12 @@ VELIX 把 AI、广告拦截、流量归因与安全防护收进同一个系统�
 不是堆叠功能，而是让每一层各司其职——安静、准确、始终在线。
 
 <p>
-  <img alt="firmware" src="https://img.shields.io/badge/FIRMWARE-v1306h61-3ee6c2?style=flat-square&labelColor=0b1220">
+  <img alt="firmware" src="https://img.shields.io/badge/FIRMWARE-v1306h104-3ee6c2?style=flat-square&labelColor=0b1220">
   <img alt="device" src="https://img.shields.io/badge/DEVICE-XR1710G-6ea8ff?style=flat-square&labelColor=0b1220">
   <img alt="wifi" src="https://img.shields.io/badge/WI--FI_7-TRI--BAND-8bf0a9?style=flat-square&labelColor=0b1220">
 </p>
 
-<a href="https://github.com/bitefor/velix/releases/latest/download/xr1710g-velix-v1306h61.itb">
+<a href="https://github.com/bitefor/velix/releases/latest/download/xr1710g-velix-v1306h104.itb">
   <img alt="Download firmware" src="https://img.shields.io/badge/DOWNLOAD-.ITB-3ee6c2?style=for-the-badge&labelColor=0b1220">
 </a>
 
@@ -99,21 +99,17 @@ VELIX 把 AI、广告拦截、流量归因与安全防护收进同一个系统�
 
 | 版本 | 文件 | 大小 | 适用 |
 |:--|:--|:--|:--|
-| **v1306h61** | `xr1710g-velix-v1306h61.itb` | 76.4 MiB | XR1710G |
-| v1306h60 | `xr1710g-velix-v1306h60.itb` | 77.4 MiB | XR1710G |
-| v1306h59 | `xr1710g-velix-v1306h59.itb` | 77.4 MiB | XR1710G |
-| v1306h58 | `xr1710g-velix-v1306h58.itb` | 77.5 MiB | XR1710G |
-| v1306h43 | `xr1710g-velix-v1306h43.itb` | 77.5 MiB | XR1710G |
+| **v1306h104** | `xr1710g-velix-v1306h104.itb` | 77.2 MiB | XR1710G |
 
 **SHA‑256**
 
 ```
-3ab9386a2f84b6bd3aca0f13e221cbe9d0a14311e498988cce4fea63941e37d4
+99278c1fb71c6f2978b126ea92c79746aa1e3502c766c24b1f2c09ebd90e3b70
 ```
 
 <div align="center">
 
-<a href="https://github.com/bitefor/velix/releases/latest/download/xr1710g-velix-v1306h61.itb">
+<a href="https://github.com/bitefor/velix/releases/latest/download/xr1710g-velix-v1306h104.itb">
   <img alt="Download firmware" src="https://img.shields.io/badge/下载固件-.ITB-3ee6c2?style=for-the-badge&labelColor=0b1220">
 </a>
 

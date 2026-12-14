@@ -1,10 +1,10 @@
 {
-  "tag": "v1306h93",
-  "version": "v1306h93",
-  "asset": "xr1710g-velix-v1306h93.itb",
-  "url": "https://github.com/bitefor/velix/releases/download/v1306h93/xr1710g-velix-v1306h93.itb",
-  "size": 80961536,
-  "sha256": "0f66c86a8ecdc343dc67a878c1d97fa7cb5400b3096981f61c1b78aae1575d10",
+  "tag": "v1306h104",
+  "version": "v1306h104",
+  "asset": "xr1710g-velix-v1306h104.itb",
+  "url": "https://github.com/bitefor/velix/releases/download/v1306h104/xr1710g-velix-v1306h104.itb",
+  "size": 80977920,
+  "sha256": "99278c1fb71c6f2978b126ea92c79746aa1e3502c766c24b1f2c09ebd90e3b70",
   "keyid": "velix-rel-3",
-  "notes": "VELIX v1306h93：修复网页整包上传卡死（流式写入）；新增运维洞察（变更关联、客户端体验/漫游/隔离、规则健康、WAN SLA、RF 历史、安全评分、备份预检、LLDP 变更）。h90+ 可 OTA；h89 及更早请先用 7KB 增量修复包或手动刷入一次。"
+  "notes": "VELIX v1306h104（含 v1306h93→h104 更新）：网络拓扑树状/概览/小卡片连线与图例统一（有线青色实线、主路由→射频紫色虚线、射频→终端按强/中/弱/差着色虚线、断开红色虚线），概览取消共用实线，首页小拓扑 Mesh 改走中央缝隙避开 LAN3；修复 6G 自动带宽/信道与 6G 被禁用不可见，纯 AP 限 160MHz、320MHz 仅 Mesh 回传；修复 OpenClash localnetwork 解析、DNS 上游归一化与回环保护，放行 Google Play 域名并解决 Play 无法打开；补齐简中/繁中/英文全页面、弹窗、AI 助手/悬浮球并修复切回中文残留英文。v1306h90+ 可在线 OTA，更早版本请先增量修复包或手动刷入。"
 }
