@@ -1,10 +1,10 @@
 {
-  "tag": "v1306h91",
-  "version": "v1306h91",
-  "asset": "xr1710g-velix-v1306h91.itb",
-  "url": "https://github.com/bitefor/velix/releases/download/v1306h91/xr1710g-velix-v1306h91.itb",
-  "size": 80957440,
-  "sha256": "5904e464e80daf2e7ad07743c1cf7d1d028a312d8bc0f0079fa6de83c333a806",
+  "tag": "v1306h93",
+  "version": "v1306h93",
+  "asset": "xr1710g-velix-v1306h93.itb",
+  "url": "https://github.com/bitefor/velix/releases/download/v1306h93/xr1710g-velix-v1306h93.itb",
+  "size": 80961536,
+  "sha256": "0f66c86a8ecdc343dc67a878c1d97fa7cb5400b3096981f61c1b78aae1575d10",
   "keyid": "velix-rel-3",
-  "notes": "VELIX v1306h91：IPv6 守护收紧（仅单 WAN/无策略路由补默认路由，relay 每次开机最多 2 次）、IPv6 页面端口说明；保留 h90 全部修复。h90+ 可 OTA；h89 及更早（含 h88）请手动刷入一次。"
+  "notes": "VELIX v1306h93：修复网页整包上传卡死（流式写入）；新增运维洞察（变更关联、客户端体验/漫游/隔离、规则健康、WAN SLA、RF 历史、安全评分、备份预检、LLDP 变更）。h90+ 可 OTA；h89 及更早请先用 7KB 增量修复包或手动刷入一次。"
 }
