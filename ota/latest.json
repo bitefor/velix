@@ -1,10 +1,10 @@
 {
-  "tag": "v1306h117",
-  "version": "v1306h117",
-  "asset": "xr1710g-velix-v1306h117.itb",
-  "url": "https://github.com/bitefor/velix/releases/download/v1306h117/xr1710g-velix-v1306h117.itb",
-  "size": 81248256,
-  "sha256": "3bd1b0bb203b174a4cbcdf279955a9727dddf24444d03c6cc0af3ff8bdcea9c4",
+  "tag": "v1306h118",
+  "version": "v1306h118",
+  "asset": "xr1710g-velix-v1306h118.itb",
+  "url": "https://github.com/bitefor/velix/releases/download/v1306h118/xr1710g-velix-v1306h118.itb",
+  "size": 81260544,
+  "sha256": "884a4aa017809f825fa2aa0ab867d1211268831b55e4122208df006ef493b5f0",
   "keyid": "velix-rel-3",
-  "notes": "VELIX v1306h117（v1306h107→v1306h117 累积更新）：对健康评分进行更科学化处理；修复设备编辑弹窗图标不显示、分类选择/图标上传/关闭异常；修复 OpenClash 下部分安卓设备无法访问 Google Play 与 YouTube 的问题；优化网页加载与运行效率，页面打开更快、切换更流畅、重复刷新和资源占用更少；同时包含 v1306h108–v1306h116 的页面加载与流畅度优化、移动端仪表板与多页面适配修复、重启后 Wi‑Fi 名称重置修复、多语言完善及升级/配置稳定性改进。v1306h107 及以上可直接在固件升级页上传整包或使用在线更新。"
+  "notes": "VELIX v1306h118（v1306h117→v1306h118 更新）：健康评估、健康报告、智能诊断、AI 分析与一键优化按路由/旁路由/AP/Mesh 节点角色显示；互联网状态与网络拓扑按角色展示上联、回传和上游信息；以太网接口支持动态识别单 WAN、WAN 换口、双 WAN、全 LAN 与 VLAN 端口；仪表板样式页卡片与样式选项背景改为纯透明。"
 }
