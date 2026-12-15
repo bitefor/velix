@@ -1,10 +1,10 @@
 {
-  "tag": "v1306h107",
-  "version": "v1306h107",
-  "asset": "xr1710g-velix-v1306h107.itb",
-  "url": "https://github.com/bitefor/velix/releases/download/v1306h107/xr1710g-velix-v1306h107.itb",
-  "size": 81117184,
-  "sha256": "97440430dcf587fc0e4bbfeda0f39db5ee22f8fe185167b532b8bb53dd87ea52",
+  "tag": "v1306h117",
+  "version": "v1306h117",
+  "asset": "xr1710g-velix-v1306h117.itb",
+  "url": "https://github.com/bitefor/velix/releases/download/v1306h117/xr1710g-velix-v1306h117.itb",
+  "size": 81248256,
+  "sha256": "3bd1b0bb203b174a4cbcdf279955a9727dddf24444d03c6cc0af3ff8bdcea9c4",
   "keyid": "velix-rel-3",
-  "notes": "VELIX v1306h107（含 v1306h106→h107 更新）：修复 2.4G 无线模式选择 Wi-Fi 7 后应用设置又被写回 Wi-Fi 6 的问题，切换模式时保留当前带宽；修复在线更新重复点击导致并发下载、长时间停在下载中的问题，同一时间仅允许一个更新任务，下载校验通过后再替换并复用已下载固件；优化镜像选择，慢速或无响应地址会快速跳过。h104/h106 用户可先上传增量包 velix-ota-client-fix-20261215.tar.gz，再在线升级到 v1306h107。"
+  "notes": "VELIX v1306h117（v1306h107→v1306h117 累积更新）：优化健康评估温度判定和综合评分；修复设备编辑弹窗图标不显示、分类选择/图标上传/关闭异常；修复 OpenClash 下部分安卓设备无法访问 Google Play 与 YouTube 的问题；同时包含 v1306h108–v1306h116 的页面加载与流畅度优化、移动端仪表板与多页面适配修复、重启后 Wi‑Fi 名称重置修复、多语言完善及升级/配置稳定性改进。v1306h107 及以上可直接在固件升级页上传整包或使用在线更新。"
 }
