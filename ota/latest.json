@@ -1,10 +1,10 @@
 {
-  "tag": "v1306h121",
-  "version": "v1306h121",
-  "asset": "xr1710g-velix-v1306h121.itb",
-  "url": "https://github.com/bitefor/velix/releases/download/v1306h121/xr1710g-velix-v1306h121.itb",
-  "size": 77558371,
-  "sha256": "d0042e605594dede695111af523b9445780bccd06d23c6c3fa62639844ef594d",
+  "tag": "v1306h126",
+  "version": "v1306h126",
+  "asset": "xr1710g-velix-v1306h126.itb",
+  "url": "https://github.com/bitefor/velix/releases/download/v1306h126/xr1710g-velix-v1306h126.itb",
+  "size": 77632099,
+  "sha256": "09b76ab1073453f3f7b22754520853a05e9386e7df4030d5bac538296357d8db",
   "keyid": "velix-rel-3",
-  "notes": "VELIX v1306h121（v1306h120→v1306h121 更新）：优化 WiFiBasic 与 SDN 加载速度，修复 WPA 间隔输入框过窄；完善 2.4G/5G/6G Wi‑Fi 模式、带宽、频道与地区规则；修复 DoS/Ping 设置与 IPv6 规则重启保持；优化 OpenClash 兼容性、DDNS 与开机网络启动；精简无用内置资源。"
+  "notes": "VELIX v1306h126（v1306h121→v1306h126 更新）：设备识别库扩展至 3,558 款、351 个品牌，支持型号别名、系列/精确型号、置信度与依据展示及手动修正；优化设备详情弹窗品牌图标与移动端布局，修复频段标签重叠/居中和图标重复；修复 /62 等前缀委派场景下 Wi‑Fi 终端无法获取 IPv6 的问题；提升首次启动与后台整包升级稳定性。"
 }
