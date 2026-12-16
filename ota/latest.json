@@ -1,10 +1,10 @@
 {
-  "tag": "v1306h120",
-  "version": "v1306h120",
-  "asset": "xr1710g-velix-v1306h120.itb",
-  "url": "https://github.com/bitefor/velix/releases/download/v1306h120/xr1710g-velix-v1306h120.itb",
-  "size": 80065123,
-  "sha256": "fbea2209839af5e3fc741824aae94d001eb92dcb3176ea2b383cda72e2b9244b",
+  "tag": "v1306h121",
+  "version": "v1306h121",
+  "asset": "xr1710g-velix-v1306h121.itb",
+  "url": "https://github.com/bitefor/velix/releases/download/v1306h121/xr1710g-velix-v1306h121.itb",
+  "size": 77558371,
+  "sha256": "d0042e605594dede695111af523b9445780bccd06d23c6c3fa62639844ef594d",
   "keyid": "velix-rel-3",
-  "notes": "VELIX v1306h120（v1306h119→v1306h120 更新）：优化全站页面加载与移动端体验；修复页面标题/背景白黑闪变与框架/卡片抖动；完善配置应用同步与重启保持；修复 OpenClash 安装后页面资源缺失；修复智能中枢指令回归测试，更新 AI 对新功能/页面/动作的认知；修复 KaelWard 广告拦截 DNS Shield 2.0 的 AI 学习策略拦截与 AI 分析超时误报。"
+  "notes": "VELIX v1306h121（v1306h120→v1306h121 更新）：优化 WiFiBasic 与 SDN 加载速度，修复 WPA 间隔输入框过窄；完善 2.4G/5G/6G Wi‑Fi 模式、带宽、频道与地区规则；修复 DoS/Ping 设置与 IPv6 规则重启保持；优化 OpenClash 兼容性、DDNS 与开机网络启动；精简无用内置资源。"
 }
