@@ -1,10 +1,10 @@
 {
-  "tag": "v1306h139",
-  "version": "v1306h139",
-  "asset": "xr1710g-velix-v1306h139.itb",
-  "url": "https://github.com/bitefor/velix/releases/download/v1306h139/xr1710g-velix-v1306h139.itb",
+  "tag": "v1306h140",
+  "version": "v1306h140",
+  "asset": "xr1710g-velix-v1306h140.itb",
+  "url": "https://github.com/bitefor/velix/releases/download/v1306h140/xr1710g-velix-v1306h140.itb",
   "size": 77783651,
-  "sha256": "9cdc36b71ce72d6e407c9d80f6cfe4ff0852f80fcd42a9d0d87ab5f8e2b29930",
+  "sha256": "2608aed2459f66b57c40cb4ebf82346c4cacd409d0533ac6405296a622084d11",
   "keyid": "velix-rel-3",
-  "notes": "VELIX v1306h139（v1306h126 → v1306h139 更新）：新增 NAS Hub，支持将代理与 AdGuard DNS 分流至飞牛 NAS，提供 NAS 侧 OpenClash 完整管理页、配置编辑/上传与 MetaCubeXD 自动连接，NAS 异常时自动回退；修复 OpenClash 保存令牌异常、DNS 上游冲突与核心自恢复，完善 IPv6 连通性及防火墙设置重启保持；优化任务调度与全站网页加载性能；重构设备详情弹窗并修复设备改名、在线终端识别、StarsMesh 弹窗、移动端布局与多语言显示问题。"
+  "notes": "VELIX v1306h140（v1306h126 → v1306h140 更新）：新增 NAS Hub，支持将代理与 AdGuard DNS 分流至飞牛 NAS，提供 NAS 侧 OpenClash 完整管理页、配置编辑/上传与 MetaCubeXD 自动连接，NAS 异常时自动回退；修复 OpenClash 保存令牌异常、DNS 上游冲突与核心自恢复，完善 IPv6 连通性及防火墙设置重启保持；优化任务调度与全站网页加载性能；重构设备详情弹窗并修复设备改名、在线终端识别、StarsMesh 弹窗、移动端布局与多语言显示问题；修复 NAS 全屋代理模式下路由器自身检查更新提示签名清单不可达。"
 }
