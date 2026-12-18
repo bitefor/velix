@@ -8,12 +8,12 @@ VELIX 把 AI、广告拦截、流量归因与安全防护收进同一个系统�
 不是堆叠功能，而是让每一层各司其职——安静、准确、始终在线。
 
 <p>
-  <img alt="firmware" src="https://img.shields.io/badge/FIRMWARE-v1306h140-3ee6c2?style=flat-square&labelColor=0b1220">
+  <img alt="firmware" src="https://img.shields.io/badge/FIRMWARE-v1306h153-3ee6c2?style=flat-square&labelColor=0b1220">
   <img alt="device" src="https://img.shields.io/badge/DEVICE-XR1710G-6ea8ff?style=flat-square&labelColor=0b1220">
   <img alt="wifi" src="https://img.shields.io/badge/WI--FI_7-TRI--BAND-8bf0a9?style=flat-square&labelColor=0b1220">
 </p>
 
-<a href="https://github.com/bitefor/velix/releases/latest/download/xr1710g-velix-v1306h140.itb">
+<a href="https://github.com/bitefor/velix/releases/latest/download/xr1710g-velix-v1306h153.itb">
   <img alt="Download firmware" src="https://img.shields.io/badge/DOWNLOAD-.ITB-3ee6c2?style=for-the-badge&labelColor=0b1220">
 </a>
 
@@ -99,27 +99,27 @@ VELIX 把 AI、广告拦截、流量归因与安全防护收进同一个系统�
 
 | 版本 | 文件 | 大小 | 适用 |
 |:--|:--|:--|:--|
-| **v1306h140** | `xr1710g-velix-v1306h140.itb` | 74.2 MiB | XR1710G |
+| **v1306h153** | `xr1710g-velix-v1306h153.itb` | 74.4 MiB | XR1710G |
 
 **SHA‑256**
 
 ```
-2608aed2459f66b57c40cb4ebf82346c4cacd409d0533ac6405296a622084d11
+7c7f2664012ee5fb6105372796932c15e82056e06be454354393f8f72c2f09bd
 ```
 
-> **v1306h107 及以上版本**可直接在“固件升级”页面上传 v1306h140 整包（选择保留配置）或使用在线更新。
+> **v1306h107 及以上版本**可直接在“固件升级”页面上传 v1306h153 整包（选择保留配置）或使用在线更新。
 >
 > 如果当前是 **v1306h90 / v1306h91 / v1306h92**，且网页整包上传卡在“处理中”：先在同一页面使用“增量更新”上传
 > [`velix-h91-webupload-fix-20261214.tar.gz`](https://github.com/bitefor/velix/releases/download/v1306h104/velix-h91-webupload-fix-20261214.tar.gz)
-> （约 1.8 KB），应用后再升级到 v1306h140 整包。
+> （约 1.8 KB），应用后再升级到 v1306h153 整包。
 >
 > 如果当前是 **v1306h104 / v1306h106**，且在线更新长时间停在“下载中”：先在同一页面使用“差分（增量）更新”上传
 > [`velix-ota-client-fix-20261215.tar.gz`](https://github.com/bitefor/velix/releases/download/v1306h107/velix-ota-client-fix-20261215.tar.gz)
-> （约 2.8 KB），应用后再升级到 v1306h140。
+> （约 2.8 KB），应用后再升级到 v1306h153。
 
 <div align="center">
 
-<a href="https://github.com/bitefor/velix/releases/latest/download/xr1710g-velix-v1306h140.itb">
+<a href="https://github.com/bitefor/velix/releases/latest/download/xr1710g-velix-v1306h153.itb">
   <img alt="Download firmware" src="https://img.shields.io/badge/下载固件-.ITB-3ee6c2?style=for-the-badge&labelColor=0b1220">
 </a>
 

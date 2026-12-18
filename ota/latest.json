@@ -1,10 +1,10 @@
 {
-  "tag": "v1306h140",
-  "version": "v1306h140",
-  "asset": "xr1710g-velix-v1306h140.itb",
-  "url": "https://github.com/bitefor/velix/releases/download/v1306h140/xr1710g-velix-v1306h140.itb",
-  "size": 77783651,
-  "sha256": "2608aed2459f66b57c40cb4ebf82346c4cacd409d0533ac6405296a622084d11",
+  "tag": "v1306h153",
+  "version": "v1306h153",
+  "asset": "xr1710g-velix-v1306h153.itb",
+  "url": "https://github.com/bitefor/velix/releases/download/v1306h153/xr1710g-velix-v1306h153.itb",
+  "size": 78013027,
+  "sha256": "7c7f2664012ee5fb6105372796932c15e82056e06be454354393f8f72c2f09bd",
   "keyid": "velix-rel-3",
-  "notes": "VELIX v1306h140（v1306h126 → v1306h140 更新）：新增 NAS Hub，支持将代理与 AdGuard DNS 分流至飞牛 NAS，提供 NAS 侧 OpenClash 完整管理页、配置编辑/上传与 MetaCubeXD 自动连接，NAS 异常时自动回退；修复 OpenClash 保存令牌异常、DNS 上游冲突与核心自恢复，完善 IPv6 连通性及防火墙设置重启保持；优化任务调度与全站网页加载性能；重构设备详情弹窗并修复设备改名、在线终端识别、StarsMesh 弹窗、移动端布局与多语言显示问题；修复 NAS 全屋代理模式下路由器自身检查更新提示签名清单不可达。"
+  "notes": "VELIX v1306h153（v1306h140 → v1306h153 更新）：新增 Wi-Fi 覆盖热力图、Mesh 漫游与回程分析、空间活动日历、信道体检与空间联动，支持手动 T1 频谱抓取和可选 T0 感知；完善 NAS Hub 配对、模块管控与代理/DNS 卸载回退；修复 OpenClash 下安卓 Google Play 商店及 YouTube 访问、IPv6 /62 /60 /56 前缀委派与自愈、AP→路由模式切换回滚、6G 自动信道回写及设备 IP 校验；新增按需 AI 设备识别与移动端弹窗优化，继续提升网页加载速度、流畅度与页面稳定性。"
 }
