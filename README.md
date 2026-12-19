@@ -3,11 +3,11 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/bitefor/velix/releases/latest/download/xr1710g-velix-v1306h155.itb">
-    <img src="assets/readme/btn-download.svg" height="42" alt="下载 v1306h155">
+  <a href="https://github.com/bitefor/velix/releases/latest/download/xr1710g-velix-v1306h156.itb">
+    <img src="assets/readme/btn-download.svg" height="42" alt="下载 v1306h156">
   </a>
   &nbsp;&nbsp;
-  <a href="https://github.com/bitefor/velix/releases/tag/v1306h155">
+  <a href="https://github.com/bitefor/velix/releases/tag/v1306h156">
     <img src="assets/readme/btn-release.svg" height="42" alt="版本说明">
   </a>
 </p>
@@ -60,7 +60,7 @@ T1 原始频谱只在手动点击时短时采集，FFT 与瀑布图在浏览器�
 <a name="connectivity"></a>
 ## 两条线路，一份稳定。
 
-WAN2 可使用 10G 或 1G LAN 口，支持自动获取、静态 IP 与 PPPoE。故障转移与负载均衡按需选择；负载均衡按流哈希分配，单条连接仍使用单个 WAN。关闭双线路后，端口和防火墙设置会自动恢复，WAN1 保持在线。
+WAN2 可使用 10G 或 1G LAN 口，支持自动获取、静态 IP 与 PPPoE。故障转移与负载均衡按需选择；负载均衡按连接分配，单条连接仍使用单个 WAN，页面会显示当前生效状态与权重比例。关闭双线路后，端口和防火墙设置会自动恢复，WAN1 保持在线。
 
 <p align="center">
   <a href="assets/readme/connectivity.png">
@@ -106,15 +106,15 @@ AI 读取本地网络状态，把自然语言转换成可预览的操作。确�
 ## 准备好升级了吗？
 
 <p align="center">
-  <sub>v1306h155 &nbsp;·&nbsp; XR1710G 整包 &nbsp;·&nbsp; 74.4 MiB</sub>
+  <sub>v1306h156 &nbsp;·&nbsp; XR1710G 整包 &nbsp;·&nbsp; 74.4 MiB</sub>
 </p>
 
 <p align="center">
-  <a href="https://github.com/bitefor/velix/releases/latest/download/xr1710g-velix-v1306h155.itb">
-    <img src="assets/readme/btn-download.svg" height="42" alt="下载 v1306h155">
+  <a href="https://github.com/bitefor/velix/releases/latest/download/xr1710g-velix-v1306h156.itb">
+    <img src="assets/readme/btn-download.svg" height="42" alt="下载 v1306h156">
   </a>
   &nbsp;&nbsp;
-  <a href="https://github.com/bitefor/velix/releases/tag/v1306h155">
+  <a href="https://github.com/bitefor/velix/releases/tag/v1306h156">
     <img src="assets/readme/btn-release.svg" height="42" alt="版本说明">
   </a>
 </p>
@@ -124,19 +124,19 @@ AI 读取本地网络状态，把自然语言转换成可预览的操作。确�
 
 <br>
 
-**文件** `xr1710g-velix-v1306h155.itb`
+**文件** `xr1710g-velix-v1306h156.itb`
 
 **SHA‑256**
 
 ```text
-3173d0e5c2b3f85775f7f6689af5e8cf8c17545b87d6da871d3b792ebb59c2bc
+51982417ac476f6f8f2553a04762c646a46d3ba7e3101b3718fcfc77031d4a2d
 ```
 
 **升级方式**
 
-- **v1306h107 及以上**：在“固件升级”页面上传 `xr1710g-velix-v1306h155.itb`（选择保留配置），或使用在线更新。
-- **v1306h90 / v1306h91 / v1306h92**：如果整包上传停在“处理中”，先用增量更新安装 [`velix-h91-webupload-fix-20261214.tar.gz`](https://github.com/bitefor/velix/releases/download/v1306h104/velix-h91-webupload-fix-20261214.tar.gz)，再升级到 v1306h155。
-- **v1306h104 / v1306h106**：如果在线更新停在“下载中”，先安装 [`velix-ota-client-fix-20261215.tar.gz`](https://github.com/bitefor/velix/releases/download/v1306h107/velix-ota-client-fix-20261215.tar.gz)，再升级到 v1306h155。
+- **v1306h107 及以上**：在“固件升级”页面上传 `xr1710g-velix-v1306h156.itb`（选择保留配置），或使用在线更新。
+- **v1306h90 / v1306h91 / v1306h92**：如果整包上传停在“处理中”，先用增量更新安装 [`velix-h91-webupload-fix-20261214.tar.gz`](https://github.com/bitefor/velix/releases/download/v1306h104/velix-h91-webupload-fix-20261214.tar.gz)，再升级到 v1306h156。
+- **v1306h104 / v1306h106**：如果在线更新停在“下载中”，先安装 [`velix-ota-client-fix-20261215.tar.gz`](https://github.com/bitefor/velix/releases/download/v1306h107/velix-ota-client-fix-20261215.tar.gz)，再升级到 v1306h156。
 - 升级前请备份配置；如需回退，请使用已验证的上一版整包。
 
 </details>

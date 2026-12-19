@@ -1,10 +1,10 @@
 {
-  "tag": "v1306h153",
-  "version": "v1306h153",
-  "asset": "xr1710g-velix-v1306h153.itb",
-  "url": "https://github.com/bitefor/velix/releases/download/v1306h153/xr1710g-velix-v1306h153.itb",
-  "size": 78013027,
-  "sha256": "7c7f2664012ee5fb6105372796932c15e82056e06be454354393f8f72c2f09bd",
+  "tag": "v1306h156",
+  "version": "v1306h156",
+  "asset": "xr1710g-velix-v1306h156.itb",
+  "url": "https://github.com/bitefor/velix/releases/download/v1306h156/xr1710g-velix-v1306h156.itb",
+  "size": 78033507,
+  "sha256": "51982417ac476f6f8f2553a04762c646a46d3ba7e3101b3718fcfc77031d4a2d",
   "keyid": "velix-rel-3",
-  "notes": "VELIX v1306h153（v1306h140 → v1306h153 更新）：新增 Wi-Fi 覆盖热力图、Mesh 漫游与回程分析、空间活动日历、信道体检与空间联动，支持手动 T1 频谱抓取和可选 T0 感知；完善 NAS Hub 配对、模块管控与代理/DNS 卸载回退；修复 OpenClash 下安卓 Google Play 商店及 YouTube 访问、IPv6 /62 /60 /56 前缀委派与自愈、AP→路由模式切换回滚、6G 自动信道回写及设备 IP 校验；新增按需 AI 设备识别与移动端弹窗优化，继续提升网页加载速度、流畅度与页面稳定性。"
+  "notes": "VELIX v1306h156（双线路负载均衡修复）：修复选择负载均衡后 WAN2 不承载流量的问题，局域网连接现可按连接与权重分散到 WAN1 / WAN2；修复 PPPoE 线路的探测、故障转移与自动回退；双线路页面新增负载均衡实际状态与权重比例显示，并同步更新状态接口。提示：负载均衡按连接分配，单条连接只使用一条 WAN，单线程测速不会叠加带宽；经 OpenClash / NAS Hub 接管的代理流量沿用各自出口。"
 }
