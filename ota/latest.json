@@ -1,10 +1,10 @@
 {
-  "tag": "v1306h156",
-  "version": "v1306h156",
-  "asset": "xr1710g-velix-v1306h156.itb",
-  "url": "https://github.com/bitefor/velix/releases/download/v1306h156/xr1710g-velix-v1306h156.itb",
+  "tag": "v1306h157",
+  "version": "v1306h157",
+  "asset": "xr1710g-velix-v1306h157.itb",
+  "url": "https://github.com/bitefor/velix/releases/download/v1306h157/xr1710g-velix-v1306h157.itb",
   "size": 78033507,
-  "sha256": "51982417ac476f6f8f2553a04762c646a46d3ba7e3101b3718fcfc77031d4a2d",
+  "sha256": "a879b1da2e7cfbfee80f0da403deb0c37df3122205c49b8b4c634dd1c7d8b910",
   "keyid": "velix-rel-3",
-  "notes": "VELIX v1306h156（双线路负载均衡修复）：修复选择负载均衡后 WAN2 不承载流量的问题，局域网连接现可按连接与权重分散到 WAN1 / WAN2；修复 PPPoE 线路的探测、故障转移与自动回退；双线路页面新增负载均衡实际状态与权重比例显示，并同步更新状态接口。提示：负载均衡按连接分配，单条连接只使用一条 WAN，单线程测速不会叠加带宽；经 OpenClash / NAS Hub 接管的代理流量沿用各自出口。"
+  "notes": "VELIX v1306h157（v1306h156 → v1306h157 更新）：修复双 PPPoE 线路在线状态误判导致负载均衡未生效的问题；完善双线路探测兼容性与直连 HTTP 兜底；双线路页面会标注兜底探测状态并清理过期探测结果。"
 }
