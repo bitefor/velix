@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://github.com/bitefor/velix/releases/latest/download/xr1710g-velix-v1306h156.itb">
-    <img src="assets/readme/btn-download.svg" height="42" alt="下载 v1306h156">
+    <img src="assets/readme/btn-download.svg?v=v1306h156-5a4ccce5" height="42" alt="下载 v1306h156">
   </a>
   &nbsp;&nbsp;
   <a href="https://github.com/bitefor/velix/releases/tag/v1306h156">
@@ -111,7 +111,7 @@ AI 读取本地网络状态，把自然语言转换成可预览的操作。确�
 
 <p align="center">
   <a href="https://github.com/bitefor/velix/releases/latest/download/xr1710g-velix-v1306h156.itb">
-    <img src="assets/readme/btn-download.svg" height="42" alt="下载 v1306h156">
+    <img src="assets/readme/btn-download.svg?v=v1306h156-5a4ccce5" height="42" alt="下载 v1306h156">
   </a>
   &nbsp;&nbsp;
   <a href="https://github.com/bitefor/velix/releases/tag/v1306h156">
