@@ -134,7 +134,7 @@ AI 读取本地网络状态，把自然语言转换成可预览的操作。确�
 
 **升级方式**
 
-- **v1306h107 及以上**：在“固件升级”页面上传 `xr1710g-velix-v1306h156.itb`（选择保留配置），或使用在线更新。
+- **v1306h107 及以上**：在“固件升级”页面上传 `xr1710g-velix-v1306h158.itb`（选择保留配置），或使用在线更新。
 - **v1306h90 / v1306h91 / v1306h92**：如果整包上传停在“处理中”，先用增量更新安装 [`velix-h91-webupload-fix-20261214.tar.gz`](https://github.com/bitefor/velix/releases/download/v1306h104/velix-h91-webupload-fix-20261214.tar.gz)，再升级到 v1306h158。
 - **v1306h104 / v1306h106**：如果在线更新停在“下载中”，先安装 [`velix-ota-client-fix-20261215.tar.gz`](https://github.com/bitefor/velix/releases/download/v1306h107/velix-ota-client-fix-20261215.tar.gz)，再升级到 v1306h158。
 - 升级前请备份配置；如需回退，请使用已验证的上一版整包。
