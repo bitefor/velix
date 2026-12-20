@@ -1,10 +1,10 @@
 {
-  "tag": "v1306h159",
-  "version": "v1306h159",
-  "asset": "xr1710g-velix-v1306h159.itb",
-  "url": "https://github.com/bitefor/velix/releases/download/v1306h159/xr1710g-velix-v1306h159.itb",
-  "size": 77992547,
-  "sha256": "05b9c491b6e69a0e44ee304f468d97f909e72e76627efef7137075d4c5f12e25",
+  "tag": "v1306h160",
+  "version": "v1306h160",
+  "asset": "xr1710g-velix-v1306h160.itb",
+  "url": "https://github.com/bitefor/velix/releases/download/v1306h160/xr1710g-velix-v1306h160.itb",
+  "size": 77996643,
+  "sha256": "20e39328bca680f5402951733504e6cd5e4d109ab96d6d3cef1af2b3721e8f18",
   "keyid": "velix-rel-3",
-  "notes": "VELIX v1306h159（v1306h158 → v1306h159 更新）：为 Wi-Fi 覆盖热力图新增 3D 俯瞰户型视图，支持模板与本地户型图、热力图与设备节点叠加、3D 地面采样，适配电脑/手机及亮暗模式。3D 展示在浏览器本地完成，不新增网络请求或路由器负载。"
+  "notes": "VELIX v1306h160（v1306h159 → v1306h160 更新）：修复 NAS Hub 在启动或代理接管回退时可能造成的 DNS 与代理出口不匹配，避免全屋 HTTPS 页面报 ERR_SSL_PROTOCOL_ERROR；异常时自动恢复本地 DNS 与 OpenClash/直连，确保上网稳定。"
 }
