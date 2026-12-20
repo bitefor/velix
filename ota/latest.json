@@ -1,10 +1,10 @@
 {
-  "tag": "v1306h158",
-  "version": "v1306h158",
-  "asset": "xr1710g-velix-v1306h158.itb",
-  "url": "https://github.com/bitefor/velix/releases/download/v1306h158/xr1710g-velix-v1306h158.itb",
-  "size": 78049891,
-  "sha256": "45ba13b065d1a659a3f2bf3ad2efcfd974ffa4d955760f740fe63562bd70c691",
+  "tag": "v1306h159",
+  "version": "v1306h159",
+  "asset": "xr1710g-velix-v1306h159.itb",
+  "url": "https://github.com/bitefor/velix/releases/download/v1306h159/xr1710g-velix-v1306h159.itb",
+  "size": 77992547,
+  "sha256": "05b9c491b6e69a0e44ee304f468d97f909e72e76627efef7137075d4c5f12e25",
   "keyid": "velix-rel-3",
-  "notes": "VELIX v1306h158（v1306h157 → v1306h158 更新）：ZeroTier 改为按需下载并完善卸载清理；修复 BasicFirewall、网络服务过滤与网址过滤的规则回显、生效、ICMP 默认值及 DNS 状态隔离问题；完善 IPv4/IPv6 传入规则管理与黑白名单；优化 VLAN/交换机/DPI 页面及定时光效设置。"
+  "notes": "VELIX v1306h159（v1306h158 → v1306h159 更新）：为 Wi-Fi 覆盖热力图新增 3D 俯瞰户型视图，支持模板与本地户型图、热力图与设备节点叠加、3D 地面采样，适配电脑/手机及亮暗模式。3D 展示在浏览器本地完成，不新增网络请求或路由器负载。"
 }
