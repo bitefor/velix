@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/bitefor/velix/releases/latest/download/xr1710g-velix-v1306h164.itb">
+  <a href="https://github.com/bitefor/velix/releases/latest/download/xr1710g-velix-v1306h163.itb">
     <img src="assets/readme/btn-download.svg?v=v1306h164-55aab202" height="42" alt="下载 v1306h164">
   </a>
   &nbsp;&nbsp;
@@ -106,11 +106,11 @@ AI 读取本地网络状态，把自然语言转换成可预览的操作。确�
 ## 准备好升级了吗？
 
 <p align="center">
-  <sub>v1306h164 &nbsp;·&nbsp; XR1710G 整包 &nbsp;·&nbsp; 60.7 MiB</sub>
+  <sub>v1306h164 &nbsp;·&nbsp; XR1710G 整包 &nbsp;·&nbsp; 74.1 MiB</sub>
 </p>
 
 <p align="center">
-  <a href="https://github.com/bitefor/velix/releases/latest/download/xr1710g-velix-v1306h164.itb">
+  <a href="https://github.com/bitefor/velix/releases/latest/download/xr1710g-velix-v1306h163.itb">
     <img src="assets/readme/btn-download.svg?v=v1306h164-55aab202" height="42" alt="下载 v1306h164">
   </a>
   &nbsp;&nbsp;
@@ -124,12 +124,12 @@ AI 读取本地网络状态，把自然语言转换成可预览的操作。确�
 
 <br>
 
-**文件** `xr1710g-velix-v1306h164.itb`
+**文件** `xr1710g-velix-v1306h163.itb`
 
 **SHA‑256**
 
 ```text
-91c4e7f26229d12c83e7248b628692c17928b8f61ff100641b98a44b78576c63
+45325c3ea6a1ac949ff775ca58c15b16e165bccb716cad8a428d2d31ce285f89
 ```
 
 **升级方式**
