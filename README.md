@@ -3,11 +3,11 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/bitefor/velix/releases/latest/download/xr1710g-velix-v1306h163.itb">
-    <img src="assets/readme/btn-download.svg?v=v1306h164-55aab202" height="42" alt="下载 v1306h164">
+  <a href="https://github.com/bitefor/velix/releases/latest/download/xr1710g-velix-v1306h168.itb">
+    <img src="assets/readme/btn-download.svg?v=v1306h168-e6df3d81" height="42" alt="下载 v1306h168">
   </a>
   &nbsp;&nbsp;
-  <a href="https://github.com/bitefor/velix/releases/tag/v1306h164">
+  <a href="https://github.com/bitefor/velix/releases/tag/v1306h168">
     <img src="assets/readme/btn-release.svg" height="42" alt="版本说明">
   </a>
 </p>
@@ -106,15 +106,15 @@ AI 读取本地网络状态，把自然语言转换成可预览的操作。确�
 ## 准备好升级了吗？
 
 <p align="center">
-  <sub>v1306h164 &nbsp;·&nbsp; XR1710G 整包 &nbsp;·&nbsp; 74.1 MiB</sub>
+  <sub>v1306h168 &nbsp;·&nbsp; XR1710G 整包 &nbsp;·&nbsp; 73.5 MiB</sub>
 </p>
 
 <p align="center">
-  <a href="https://github.com/bitefor/velix/releases/latest/download/xr1710g-velix-v1306h163.itb">
-    <img src="assets/readme/btn-download.svg?v=v1306h164-55aab202" height="42" alt="下载 v1306h164">
+  <a href="https://github.com/bitefor/velix/releases/latest/download/xr1710g-velix-v1306h168.itb">
+    <img src="assets/readme/btn-download.svg?v=v1306h168-e6df3d81" height="42" alt="下载 v1306h168">
   </a>
   &nbsp;&nbsp;
-  <a href="https://github.com/bitefor/velix/releases/tag/v1306h164">
+  <a href="https://github.com/bitefor/velix/releases/tag/v1306h168">
     <img src="assets/readme/btn-release.svg" height="42" alt="版本说明">
   </a>
 </p>
@@ -124,19 +124,19 @@ AI 读取本地网络状态，把自然语言转换成可预览的操作。确�
 
 <br>
 
-**文件** `xr1710g-velix-v1306h163.itb`
+**文件** `xr1710g-velix-v1306h168.itb`
 
 **SHA‑256**
 
 ```text
-45325c3ea6a1ac949ff775ca58c15b16e165bccb716cad8a428d2d31ce285f89
+183fca96d7b797f0fd43cbf38b5dafa0a77759ea4558c13d161adc1d53816d33
 ```
 
 **升级方式**
 
 - **v1306h107 及以上**：在“固件升级”页面上传 `xr1710g-velix-v1306h160.itb`（选择保留配置），或使用在线更新。
-- **v1306h90 / v1306h91 / v1306h92**：如果整包上传停在“处理中”，先用增量更新安装 [`velix-h91-webupload-fix-20261214.tar.gz`](https://github.com/bitefor/velix/releases/download/v1306h104/velix-h91-webupload-fix-20261214.tar.gz)，再升级到 v1306h164。
-- **v1306h104 / v1306h106**：如果在线更新停在“下载中”，先安装 [`velix-ota-client-fix-20261215.tar.gz`](https://github.com/bitefor/velix/releases/download/v1306h107/velix-ota-client-fix-20261215.tar.gz)，再升级到 v1306h164。
+- **v1306h90 / v1306h91 / v1306h92**：如果整包上传停在“处理中”，先用增量更新安装 [`velix-h91-webupload-fix-20261214.tar.gz`](https://github.com/bitefor/velix/releases/download/v1306h104/velix-h91-webupload-fix-20261214.tar.gz)，再升级到 v1306h168。
+- **v1306h104 / v1306h106**：如果在线更新停在“下载中”，先安装 [`velix-ota-client-fix-20261215.tar.gz`](https://github.com/bitefor/velix/releases/download/v1306h107/velix-ota-client-fix-20261215.tar.gz)，再升级到 v1306h168。
 - 升级前请备份配置；如需回退，请使用已验证的上一版整包。
 
 </details>
