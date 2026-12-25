@@ -1,10 +1,12 @@
 {
-  "tag": "v1306h160",
-  "version": "v1306h160",
-  "asset": "xr1710g-velix-v1306h160.itb",
-  "url": "https://github.com/bitefor/velix/releases/download/v1306h160/xr1710g-velix-v1306h160.itb",
-  "size": 77996643,
-  "sha256": "20e39328bca680f5402951733504e6cd5e4d109ab96d6d3cef1af2b3721e8f18",
+  "tag": "v1306h196",
+  "version": "v1306h196",
+  "asset": "xr1710g-velix-v1306h196.itb",
+  "file": "xr1710g-velix-v1306h196.itb",
+  "config_policy": "choice",
+  "url": "https://github.com/bitefor/velix/releases/download/v1306h196/xr1710g-velix-v1306h196.itb",
+  "size": 78951011,
+  "sha256": "ce04c34129ac2822ea7cf77c936cd68616542b47fa5aee1d115f5c27336cbff3",
   "keyid": "velix-rel-3",
-  "notes": "VELIX v1306h160（v1306h159 → v1306h160 更新）：修复 NAS Hub 在启动或代理接管回退时可能造成的 DNS 与代理出口不匹配，避免全屋 HTTPS 页面报 ERR_SSL_PROTOCOL_ERROR；异常时自动恢复本地 DNS 与 OpenClash/直连，确保上网稳定。"
+  "notes": "VELIX v1306h196（XR1710G 整包） 更新范围：GitHub 上一个发布版本 v1306h168 → v1306h196（不包含 v1306h168 自身更新说明） 内核与底层 内核升级至 Linux 6.18.68，同步重建 255 个内核模块、BTF / BTFids、DTS、NPU / PPE / SOE、PCIe、thermal、PHY / UART / AFE 与 Airoha 网络驱动。 选择性吸收 OpenWrt SNAPSHOT r39735 的通用修复（busybox、iw、netifd、firewall4/ucode、wifi-scripts 等），保留 XR1710G 专用 DTS、驱动与 Velix 定制补丁。 修复 6.18.68 下 Wi‑Fi flow offload / PPE 路径，恢复 2.4G / 5G / 6G 与有线转发的硬件卸载；整理 mt7996e 模块索引与旧内核残留，保留 T1 频谱采集与回滚能力。 完成旧 Velix 补丁与上游补丁的冲突清理和台账复核；保留已验证可启动的网络安全模块。 网络、IPv6 与 Wi‑Fi 修复 PPPoE 下 wan6 / wan6 双 DHCPv6 客户端冲突导致的接口反复重启与高负载。 改进 IPv6 委派承接（/62、/64）、LAN IPv6 下发、IPv6 中继学习与防火墙规则保持。 修复 LAN DNS 被写死、关闭路由器 DNS 后不下发上游 DNS 的问题；修复双 WAN / WAN2 状态、角色切换与线路健康检查。 修复设备离线后仍显示在线、在线终端识别、AP/旁路由模式兼容与 Wi‑Fi 自动信道回写问题。 设备指纹抓包改为按需、被动采集，不再让 br-lan 进入 promiscuous 模式，降低偶发延迟与掉速。 代理、NAS Hub 与 Honk 完善 Honk 数据路径、eBPF 挂钩真实校验与自启；修复 Honk 页面挂钩状态与 OpenClash / PassWall / NAS Hub 互斥。 修复 OpenClash 核心按需安装、fail-closed、legacy ip6tables 分支保护、规则应用与重启保持。 增强 NAS Hub：静态文件门禁、配对与备份安全、VDSE 尊重关闭、NAS 故障自动回退、NAS 侧 OpenClash 入口与代理管理；NAS 离线不影响路由器 WAN / Wi‑Fi / Mesh。 安全与供应链 修复 Web 认证 / 权限旁路、CSRF / RBAC、nvram 敏感键读取、路径穿越、跨角色缓存、登录限速与反射 XSS。 加强 OTA、备份 / 恢复、规则包与插件供应链校验：Ed25519 签名、SHA-256、fail-closed、无签名 delta 默认禁用、备份保留清单与…"
 }
