@@ -1,12 +1,12 @@
 {
-  "tag": "v1306h200",
-  "version": "v1306h200",
-  "asset": "xr1710g-velix-v1306h200.itb",
-  "file": "xr1710g-velix-v1306h200.itb",
+  "tag": "v1306h201",
+  "version": "v1306h201",
+  "asset": "xr1710g-velix-v1306h201.itb",
+  "file": "xr1710g-velix-v1306h201.itb",
   "config_policy": "choice",
-  "url": "https://github.com/bitefor/velix/releases/download/v1306h200/xr1710g-velix-v1306h200.itb",
-  "size": 78754403,
-  "sha256": "7b8b7a9272781c005c6e77c533cbb5cec45608102d64d2b35a0218d7bd0934da",
+  "url": "https://github.com/bitefor/velix/releases/download/v1306h201/xr1710g-velix-v1306h201.itb",
+  "size": 78758499,
+  "sha256": "ea11049eb8613654652335b1772a7fbfe0446ddba8cdace31524ad8b1353babc",
   "keyid": "velix-rel-3",
-  "notes": "VELIX v1306h200（XR1710G 整包） 更新范围：GitHub 上一个发布版本 v1306h198 → v1306h200（不包含 v1306h198 自身更新说明） 内核与底层 内核保持 Linux 6.18.68（与 v1306h198 相同）；本区间未改动内核、驱动、NPU / PPE、Wi‑Fi 射频行为、IPv6、Mesh 与双 WAN 路径，相关行为与 v1306h198 一致。 QIS 初始化与管理员登录修复（v1306h199） 新增 www/js/vx-chpass-post.js，将 httpApi.chpass 由旧的 GET 覆盖为 POST：新用户名 / 新密码按 Base64 提交，当前密码按 MD5 校验；修复 QIS 初始化设置登录账号密码后无法用新凭据登录、反复跳回初始化页，以及系统设置中修改登录名 / 密码不生效的问题。 QISwizard.htm、System.asp、AdvancedSystemContent.asp 引入上述脚本，初始化向导与两处系统设置页统一走 POST 改密。 asp.uc：首次 QIS 阶段放行 chpass.cgi；管理员凭据（httpusername、httppasswd、defpassenable）不再进入可回滚配置快照，避免无线 / 网络校验失败回滚时误删或还原登录凭据导致锁死；禁止空用户名 / 空密码覆盖现有凭据；兼容 defpassenable=1；qisapply.cgi 用户名回退读取 httpusername 与已保存值，缺省不再写死为 admin。 5G 信道页面 DFS 标注修复（v1306h200） 修复 WiFiBasic.asp 中 vxDfsSuffix 在勾选 160 MHz 时扫描整个 160 MHz 频块、把 36 / 40 / 44 / 48 等非 DFS 主信道误标为 DFS 的问题。 现在仅当所选主信道本身在监管 DFS 信道列表中时才显示 DFS 标注：36 / 40 / 44 / 48 不再误标，52 / 64 / 100 等真正 DFS 信道仍保留标注；仅修正页面标注，不改变信道 / 带宽选项与射频配置。 发布说明 v1306h199 为内部构建，未单独发布；本次发布固件为 v1306h200。 升级说明 v1306h198 及 v1306h107 以上版本可直接在「固件升级」页通过在线 OTA 升级到 v1306h200，也可手动上传整包并选择保留配置。 h168 用户可先通过 OTA 升级到 v1306h196，再继续升级到 v1306h200；内置 OTA 客户端直接识别 ota/latest.json（velix-rel-3 Ed25519 签名）。 升级前建议先备份配置；如需回退，请使用已验证的上一版整包。 校验 文件：…"
+  "notes": "VELIX v1306h201（XR1710G 整包） 更新范围：GitHub 上一个发布版本 v1306h200 → v1306h201（不包含 v1306h200 自身更新说明） 内核与底层 内核保持 Linux 6.18.68（与 v1306h200 相同）；本版本未改动内核、驱动、NPU / PPE、Wi‑Fi 射频行为、IPv6、Mesh 与双 WAN 路径，相关行为与 v1306h200 一致。 网络拓扑卡片交互修复 修复仪表板「网络拓扑」卡片顶部「互联网」小卡片点击无反应：补齐可点击属性、整卡命中区域、悬停反馈与键盘操作支持；点击后弹出互联网 WAN 概览（接入类型、连接状态、WAN IP、LAN 地址、网关、DNS）。 修复射频 / 2.4G / 5G / 6G 小卡片在设备超过 2 台时「另有 X 台设备 · 查看全部」点击无反应：增加覆盖整行的 24px 点击与触摸区域，并保留悬停反馈；点击后弹出该射频全部设备列表，显示设备名称、型号、IP、信号强度与连接速率。 合并「射频」卡片弹出全部 Wi‑Fi 设备；展开后的 2.4G / 5G / 6G 卡片仅弹出对应频段设备；同时为「+ N 个分支」补齐可点击区域。 升级说明 v1306h200 及 v1306h107 以上版本可直接在「固件升级」页通过在线 OTA 升级到 v1306h201，也可手动上传整包并选择保留配置。 升级前建议先备份配置；如需回退，请使用已验证的上一版整包 v1306h200。 校验 文件：xr1710g-velix-v1306h201.itb 大小：78,758,499 B（约 75.11 MiB） SHA-256：ea11049eb8613654652335b1772a7fbfe0446ddba8cdace31524ad8b1353babc"
 }
