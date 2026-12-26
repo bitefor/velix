@@ -1,12 +1,12 @@
 {
-  "tag": "v1306h198",
-  "version": "v1306h198",
-  "asset": "xr1710g-velix-v1306h198.itb",
-  "file": "xr1710g-velix-v1306h198.itb",
+  "tag": "v1306h200",
+  "version": "v1306h200",
+  "asset": "xr1710g-velix-v1306h200.itb",
+  "file": "xr1710g-velix-v1306h200.itb",
   "config_policy": "choice",
-  "url": "https://github.com/bitefor/velix/releases/download/v1306h198/xr1710g-velix-v1306h198.itb",
+  "url": "https://github.com/bitefor/velix/releases/download/v1306h200/xr1710g-velix-v1306h200.itb",
   "size": 78754403,
-  "sha256": "bb33510f356e308f9c3e09b95d0598d985922433b6185f087afb0bec391bdc04",
+  "sha256": "7b8b7a9272781c005c6e77c533cbb5cec45608102d64d2b35a0218d7bd0934da",
   "keyid": "velix-rel-3",
-  "notes": "VELIX v1306h198（XR1710G 整包） 更新范围：GitHub 上一个发布版本 v1306h196 → v1306h198（不包含 v1306h196 自身更新说明） 内核与底层 内核保持 Linux 6.18.68（与 v1306h196 相同）；本区间未改动内核、驱动与硬件卸载路径，NPU / PPE、Wi‑Fi、IPv6、Mesh 行为与 v1306h196 一致。 移除未被引用的 strace 及其 APK 元数据，整包缩小约 1.1 MB，为更多页面资源留出 FIT 余量。 IP 连接弹窗与网络地图 仪表板互联网状态卡片点击地球新增 IP 连接弹窗：接入 Honk / OpenClash 真实数据（本地只读缓存，45s / 300s，不新增后台轮询）；地图使用 1714 点静态世界点阵，无运行时计算。 修复世界点阵经度偏移导致的地理坐标错位，链路落点与真实位置一致。 新增缩放工具条（− / 百分比 / ＋）、聚焦 ↔ 全景、拖拽平移、双指捏合、双击、⌘/Ctrl + 滚轮以指针为中心缩放；圆点、描边、虚线在缩放时保持恒定屏幕尺寸。 链路加粗提亮，标签 8 方向候选 + 碰撞避让，只渲染可视区节点；适配移动端触控与高度。 修复设备图标库弹窗被 IP 弹窗遮挡的层级问题，清理 vx-ip- 类名冲突。 拓扑图 射频 / 2.4G / 5G / 6G 卡片只显示最近连接的 2 台设备，其余显示「另有 N 台设备 · 查看全部」，点击弹出完整设备列表。 LAN / 射频分支卡片底部对齐并分散连线起点，减少连线重合与遮挡。 有线实线、无线虚线在连接状态下呈现纯 CSS 流动效果，离线静止；不增加 CPU 轮询。 更新完整拓扑 / 只看骨干图例为新配色；修复「有线」筛选未压暗 Wi‑Fi 的问题。 拓扑、设备排行、流量管家与设备详情弹窗统一接入真实设备图标；修复 LAN 端口的设备误显示与假在线。 设备识别与设备图标管理 流量管家新增「设备图标管理」（VelixDeviceIcons.asp）：按品牌 / 产品类型 / 搜索挑选图标，按需下载图标包（GitHub device-icons-v1）、自定义上传、按 MAC 指定并应用到仪表板 / 拓扑 / 排行 / 流量管家 / 设备弹窗；图标包与选择状态保存在本地，不占固件体积。 设备识别库扩容与校正：UIDB 3558 → 3587 条、规则 850 → 897 条，补充 Asustor 多型号、飞牛 fnOS、UGREEN、TerraMaster、TrueNAS、Unraid、CasaOS、ZimaOS、OpenMediaVault、Proxmox、Zspace 等 NAS / 迷你主机与通用 IoT。 AI 设备识别放开完整局域网特征（不含密码、配置与流量），提高识别阈值敏感度，缓存升级…"
+  "notes": "VELIX v1306h200（XR1710G 整包） 更新范围：GitHub 上一个发布版本 v1306h198 → v1306h200（不包含 v1306h198 自身更新说明） 内核与底层 内核保持 Linux 6.18.68（与 v1306h198 相同）；本区间未改动内核、驱动、NPU / PPE、Wi‑Fi 射频行为、IPv6、Mesh 与双 WAN 路径，相关行为与 v1306h198 一致。 QIS 初始化与管理员登录修复（v1306h199） 新增 www/js/vx-chpass-post.js，将 httpApi.chpass 由旧的 GET 覆盖为 POST：新用户名 / 新密码按 Base64 提交，当前密码按 MD5 校验；修复 QIS 初始化设置登录账号密码后无法用新凭据登录、反复跳回初始化页，以及系统设置中修改登录名 / 密码不生效的问题。 QISwizard.htm、System.asp、AdvancedSystemContent.asp 引入上述脚本，初始化向导与两处系统设置页统一走 POST 改密。 asp.uc：首次 QIS 阶段放行 chpass.cgi；管理员凭据（httpusername、httppasswd、defpassenable）不再进入可回滚配置快照，避免无线 / 网络校验失败回滚时误删或还原登录凭据导致锁死；禁止空用户名 / 空密码覆盖现有凭据；兼容 defpassenable=1；qisapply.cgi 用户名回退读取 httpusername 与已保存值，缺省不再写死为 admin。 5G 信道页面 DFS 标注修复（v1306h200） 修复 WiFiBasic.asp 中 vxDfsSuffix 在勾选 160 MHz 时扫描整个 160 MHz 频块、把 36 / 40 / 44 / 48 等非 DFS 主信道误标为 DFS 的问题。 现在仅当所选主信道本身在监管 DFS 信道列表中时才显示 DFS 标注：36 / 40 / 44 / 48 不再误标，52 / 64 / 100 等真正 DFS 信道仍保留标注；仅修正页面标注，不改变信道 / 带宽选项与射频配置。 发布说明 v1306h199 为内部构建，未单独发布；本次发布固件为 v1306h200。 升级说明 v1306h198 及 v1306h107 以上版本可直接在「固件升级」页通过在线 OTA 升级到 v1306h200，也可手动上传整包并选择保留配置。 h168 用户可先通过 OTA 升级到 v1306h196，再继续升级到 v1306h200；内置 OTA 客户端直接识别 ota/latest.json（velix-rel-3 Ed25519 签名）。 升级前建议先备份配置；如需回退，请使用已验证的上一版整包。 校验 文件：…"
 }
