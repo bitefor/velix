@@ -1,12 +1,12 @@
 {
-  "tag": "v1306h196",
-  "version": "v1306h196",
-  "asset": "xr1710g-velix-v1306h196.itb",
-  "file": "xr1710g-velix-v1306h196.itb",
+  "tag": "v1306h198",
+  "version": "v1306h198",
+  "asset": "xr1710g-velix-v1306h198.itb",
+  "file": "xr1710g-velix-v1306h198.itb",
   "config_policy": "choice",
-  "url": "https://github.com/bitefor/velix/releases/download/v1306h196/xr1710g-velix-v1306h196.itb",
-  "size": 78951011,
-  "sha256": "ce04c34129ac2822ea7cf77c936cd68616542b47fa5aee1d115f5c27336cbff3",
+  "url": "https://github.com/bitefor/velix/releases/download/v1306h198/xr1710g-velix-v1306h198.itb",
+  "size": 78754403,
+  "sha256": "bb33510f356e308f9c3e09b95d0598d985922433b6185f087afb0bec391bdc04",
   "keyid": "velix-rel-3",
-  "notes": "VELIX v1306h196（XR1710G 整包） 更新范围：GitHub 上一个发布版本 v1306h168 → v1306h196（不包含 v1306h168 自身更新说明） 内核与底层 内核升级至 Linux 6.18.68，同步重建 255 个内核模块、BTF / BTFids、DTS、NPU / PPE / SOE、PCIe、thermal、PHY / UART / AFE 与 Airoha 网络驱动。 选择性吸收 OpenWrt SNAPSHOT r39735 的通用修复（busybox、iw、netifd、firewall4/ucode、wifi-scripts 等），保留 XR1710G 专用 DTS、驱动与 Velix 定制补丁。 修复 6.18.68 下 Wi‑Fi flow offload / PPE 路径，恢复 2.4G / 5G / 6G 与有线转发的硬件卸载；整理 mt7996e 模块索引与旧内核残留，保留 T1 频谱采集与回滚能力。 完成旧 Velix 补丁与上游补丁的冲突清理和台账复核；保留已验证可启动的网络安全模块。 网络、IPv6 与 Wi‑Fi 修复 PPPoE 下 wan6 / wan6 双 DHCPv6 客户端冲突导致的接口反复重启与高负载。 改进 IPv6 委派承接（/62、/64）、LAN IPv6 下发、IPv6 中继学习与防火墙规则保持。 修复 LAN DNS 被写死、关闭路由器 DNS 后不下发上游 DNS 的问题；修复双 WAN / WAN2 状态、角色切换与线路健康检查。 修复设备离线后仍显示在线、在线终端识别、AP/旁路由模式兼容与 Wi‑Fi 自动信道回写问题。 设备指纹抓包改为按需、被动采集，不再让 br-lan 进入 promiscuous 模式，降低偶发延迟与掉速。 代理、NAS Hub 与 Honk 完善 Honk 数据路径、eBPF 挂钩真实校验与自启；修复 Honk 页面挂钩状态与 OpenClash / PassWall / NAS Hub 互斥。 修复 OpenClash 核心按需安装、fail-closed、legacy ip6tables 分支保护、规则应用与重启保持。 增强 NAS Hub：静态文件门禁、配对与备份安全、VDSE 尊重关闭、NAS 故障自动回退、NAS 侧 OpenClash 入口与代理管理；NAS 离线不影响路由器 WAN / Wi‑Fi / Mesh。 安全与供应链 修复 Web 认证 / 权限旁路、CSRF / RBAC、nvram 敏感键读取、路径穿越、跨角色缓存、登录限速与反射 XSS。 加强 OTA、备份 / 恢复、规则包与插件供应链校验：Ed25519 签名、SHA-256、fail-closed、无签名 delta 默认禁用、备份保留清单与…"
+  "notes": "VELIX v1306h198（XR1710G 整包） 更新范围：GitHub 上一个发布版本 v1306h196 → v1306h198（不包含 v1306h196 自身更新说明） 内核与底层 内核保持 Linux 6.18.68（与 v1306h196 相同）；本区间未改动内核、驱动与硬件卸载路径，NPU / PPE、Wi‑Fi、IPv6、Mesh 行为与 v1306h196 一致。 移除未被引用的 strace 及其 APK 元数据，整包缩小约 1.1 MB，为更多页面资源留出 FIT 余量。 IP 连接弹窗与网络地图 仪表板互联网状态卡片点击地球新增 IP 连接弹窗：接入 Honk / OpenClash 真实数据（本地只读缓存，45s / 300s，不新增后台轮询）；地图使用 1714 点静态世界点阵，无运行时计算。 修复世界点阵经度偏移导致的地理坐标错位，链路落点与真实位置一致。 新增缩放工具条（− / 百分比 / ＋）、聚焦 ↔ 全景、拖拽平移、双指捏合、双击、⌘/Ctrl + 滚轮以指针为中心缩放；圆点、描边、虚线在缩放时保持恒定屏幕尺寸。 链路加粗提亮，标签 8 方向候选 + 碰撞避让，只渲染可视区节点；适配移动端触控与高度。 修复设备图标库弹窗被 IP 弹窗遮挡的层级问题，清理 vx-ip- 类名冲突。 拓扑图 射频 / 2.4G / 5G / 6G 卡片只显示最近连接的 2 台设备，其余显示「另有 N 台设备 · 查看全部」，点击弹出完整设备列表。 LAN / 射频分支卡片底部对齐并分散连线起点，减少连线重合与遮挡。 有线实线、无线虚线在连接状态下呈现纯 CSS 流动效果，离线静止；不增加 CPU 轮询。 更新完整拓扑 / 只看骨干图例为新配色；修复「有线」筛选未压暗 Wi‑Fi 的问题。 拓扑、设备排行、流量管家与设备详情弹窗统一接入真实设备图标；修复 LAN 端口的设备误显示与假在线。 设备识别与设备图标管理 流量管家新增「设备图标管理」（VelixDeviceIcons.asp）：按品牌 / 产品类型 / 搜索挑选图标，按需下载图标包（GitHub device-icons-v1）、自定义上传、按 MAC 指定并应用到仪表板 / 拓扑 / 排行 / 流量管家 / 设备弹窗；图标包与选择状态保存在本地，不占固件体积。 设备识别库扩容与校正：UIDB 3558 → 3587 条、规则 850 → 897 条，补充 Asustor 多型号、飞牛 fnOS、UGREEN、TerraMaster、TrueNAS、Unraid、CasaOS、ZimaOS、OpenMediaVault、Proxmox、Zspace 等 NAS / 迷你主机与通用 IoT。 AI 设备识别放开完整局域网特征（不含密码、配置与流量），提高识别阈值敏感度，缓存升级…"
 }
