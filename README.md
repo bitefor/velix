@@ -136,7 +136,7 @@ StarsMesh / AiMesh 组网：节点添加、回传状态、漫游记录、子节�
 
 流量管家（一般设置菜单）：实时速率、设备与应用排行、近 24 小时与历史趋势、深洞察明细。仪表板底部也有应用 / 设备排行和网络流量图，见上方真实截图。
 
-QoS：带宽限制、流量限速、游戏优先、SQM。游戏加速含 GameBoost、UU 加速器、WTFast 入口。
+QoS：带宽限制、流量限速、游戏优先、SQM。游戏加速含 Game加速入口。
 
 <p align="center">
   <img src="assets/readme/dashboard-real-traffic.jpg" width="100%" alt="仪表板应用与设备排行（真实截图，已脱敏）">
