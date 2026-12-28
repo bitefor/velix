@@ -1,12 +1,12 @@
 {
-  "tag": "v1306h201",
-  "version": "v1306h201",
-  "asset": "xr1710g-velix-v1306h201.itb",
-  "file": "xr1710g-velix-v1306h201.itb",
+  "tag": "v1306h208",
+  "version": "v1306h208",
+  "asset": "xr1710g-velix-v1306h208.itb",
+  "file": "xr1710g-velix-v1306h208.itb",
   "config_policy": "choice",
-  "url": "https://github.com/bitefor/velix/releases/download/v1306h201/xr1710g-velix-v1306h201.itb",
-  "size": 78758499,
-  "sha256": "ea11049eb8613654652335b1772a7fbfe0446ddba8cdace31524ad8b1353babc",
+  "url": "https://github.com/bitefor/velix/releases/download/v1306h208/xr1710g-velix-v1306h208.itb",
+  "size": 78643811,
+  "sha256": "c1a7646e784b3e29e05e121f260028ac9bcf83123576613cc133c206070d9379",
   "keyid": "velix-rel-3",
-  "notes": "VELIX v1306h201（XR1710G 整包） 更新范围：GitHub 上一个发布版本 v1306h200 → v1306h201（不包含 v1306h200 自身更新说明） 内核与底层 内核保持 Linux 6.18.68（与 v1306h200 相同）；本版本未改动内核、驱动、NPU / PPE、Wi‑Fi 射频行为、IPv6、Mesh 与双 WAN 路径，相关行为与 v1306h200 一致。 网络拓扑卡片交互修复 修复仪表板「网络拓扑」卡片顶部「互联网」小卡片点击无反应：补齐可点击属性、整卡命中区域、悬停反馈与键盘操作支持；点击后弹出互联网 WAN 概览（接入类型、连接状态、WAN IP、LAN 地址、网关、DNS）。 修复射频 / 2.4G / 5G / 6G 小卡片在设备超过 2 台时「另有 X 台设备 · 查看全部」点击无反应：增加覆盖整行的 24px 点击与触摸区域，并保留悬停反馈；点击后弹出该射频全部设备列表，显示设备名称、型号、IP、信号强度与连接速率。 合并「射频」卡片弹出全部 Wi‑Fi 设备；展开后的 2.4G / 5G / 6G 卡片仅弹出对应频段设备；同时为「+ N 个分支」补齐可点击区域。 升级说明 v1306h200 及 v1306h107 以上版本可直接在「固件升级」页通过在线 OTA 升级到 v1306h201，也可手动上传整包并选择保留配置。 升级前建议先备份配置；如需回退，请使用已验证的上一版整包 v1306h200。 校验 文件：xr1710g-velix-v1306h201.itb 大小：78,758,499 B（约 75.11 MiB） SHA-256：ea11049eb8613654652335b1772a7fbfe0446ddba8cdace31524ad8b1353babc"
+  "notes": "VELIX v1306h208（XR1710G 整包） 更新范围：GitHub 上一个发布版本 v1306h201 → v1306h208（不包含 v1306h201 自身更新说明） Wi‑Fi 与射频 升级 mt76-next 至 8ff5a5a1（约 606 个上游提交），并切换到基于 OpenWrt r39823 的 backports-7.2；保留 Velix 的 NPU、T1 频谱、EHT rate-control 与 WED 定制。 补回 cfg80211 valid_rule() 数据库边界检查，修正 600-mac80211-allow-vht-on-2g 的判断表达式，避免畸形 regulatory.db 越界读取及 2.4G VHT 判断错误。 集成 MT7996 WM 固件 4 项 overlay：dpd_restore_fix（修复 5G EHT160 / 6G EHT320 的 DPD/PA LUT 恢复异常导致的吞吐骤降）、bf_muru、rro_ba_fix、pp_ctrl_guard；固件体积不变，不增加路由器 CPU 开销。 合入 yyh 相关修复：未打孔信道不再被强制 preamble puncturing（force_bitmap_ctrl）、2.4/5/6 GHz legacy rate mask、320 MHz 下 160 MHz 对端 BF 维度、双 PPE MTU 与 GDM2 loopback 槽位；保留 Velix 的 PPPoE/VLAN MTU 聚合逻辑。 修复 NPU RX DSA 口识别、RX refill ring 发布顺序、DMA descriptor 初始化与 completion 处理，提升 AP/桥接场景硬件卸载稳定性。 网络、DDNS 与 WireGuard 国内 DDNS：修复 IPv6 接口名解析（去除 @ifN）、脚本权限及阿里云/Cloudflare/华为云成功响应匹配；Oray/3322 不再误选不支持的 IPv6 记录类型。 WireGuard：PPPoE/双 WAN 场景正确获取公网 IPv4 并生成 SNAT/MASQUERADE 规则；服务器端点优先使用 LAN 地址；保留服务器对端回程路由；新增 AllowedIPs 预设（仅内网、全局 IPv4、IPv4+IPv6）；默认地址统一为 10.6.0.x。 内核、模块与系统 同步上游软件包更新：curl/OpenSSL/dropbear/DDNS、wpad/hostapd、iwinfo、usteer、wifi-scripts、wireless-regdb 及 CA 证书；补充 Airoha PCS 校验与 NCT7802 温控通道 DTS。 以当前 6.18.68 vmlinux 为基准重新编译全部 254 个内核/外置…"
 }

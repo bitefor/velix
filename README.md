@@ -24,11 +24,11 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/bitefor/velix/releases/download/v1306h201/xr1710g-velix-v1306h201.itb">
-    <img src="assets/readme/btn-download.svg" height="42" alt="下载 v1306h201">
+  <a href="https://github.com/bitefor/velix/releases/download/v1306h208/xr1710g-velix-v1306h208.itb">
+    <img src="assets/readme/btn-download.svg?v=v1306h208-2f4a2a6d" height="42" alt="下载 v1306h208">
   </a>
   &nbsp;&nbsp;
-  <a href="https://github.com/bitefor/velix/releases/tag/v1306h201">
+  <a href="https://github.com/bitefor/velix/releases/tag/v1306h208">
     <img src="assets/readme/btn-release.svg" height="42" alt="版本说明">
   </a>
 </p>
@@ -268,15 +268,15 @@ flowchart LR
 ## 下载
 
 <p align="center">
-  <sub>v1306h201 · XR1710G 整包 · 75.11 MiB · Linux 6.18.68</sub>
+  <sub>v1306h208 · XR1710G 整包 · 75.0 MiB · Linux 6.18.68</sub>
 </p>
 
 <p align="center">
-  <a href="https://github.com/bitefor/velix/releases/download/v1306h201/xr1710g-velix-v1306h201.itb">
-    <img src="assets/readme/btn-download.svg" height="42" alt="下载 v1306h201">
+  <a href="https://github.com/bitefor/velix/releases/download/v1306h208/xr1710g-velix-v1306h208.itb">
+    <img src="assets/readme/btn-download.svg?v=v1306h208-2f4a2a6d" height="42" alt="下载 v1306h208">
   </a>
   &nbsp;&nbsp;
-  <a href="https://github.com/bitefor/velix/releases/tag/v1306h201">
+  <a href="https://github.com/bitefor/velix/releases/tag/v1306h208">
     <img src="assets/readme/btn-release.svg" height="42" alt="版本说明">
   </a>
 </p>
@@ -286,12 +286,12 @@ flowchart LR
 
 <br>
 
-**文件** `xr1710g-velix-v1306h201.itb`（78,758,499 B）
+**文件** `xr1710g-velix-v1306h208.itb`（78,643,811 B）
 
 **SHA‑256**
 
 ```text
-ea11049eb8613654652335b1772a7fbfe0446ddba8cdace31524ad8b1353babc
+c1a7646e784b3e29e05e121f260028ac9bcf83123576613cc133c206070d9379
 ```
 
 **升级**

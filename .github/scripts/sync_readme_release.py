@@ -87,8 +87,9 @@ def render_files(readme, svg, repo, tag, asset_name, size, sha256):
     repo_url = re.escape(f"https://github.com/{repo}")
 
     readme_updated = required_sub(
-        re.escape(f"https://github.com/{repo}") + r"/releases/latest/download/[^\"\s<]+\.itb",
-        lambda match: f"https://github.com/{repo}/releases/latest/download/{asset_name}",
+        re.escape(f"https://github.com/{repo}")
+        + r"/releases/(?:latest/download|download/[^/\"\s<]+)/[^\"\s<]+\.itb",
+        lambda match: f"https://github.com/{repo}/releases/download/{tag}/{asset_name}",
         readme,
         "download asset link",
     )
@@ -113,8 +114,8 @@ def render_files(readme, svg, repo, tag, asset_name, size, sha256):
         "download button image source",
     )
     readme_updated = required_sub(
-        r"(<sub>\s*)([^<\s&]+)(\s*&nbsp;·&nbsp;\s*XR1710G 整包\s*&nbsp;·&nbsp;\s*)"
-        r"([0-9.]+\s*MiB)(\s*</sub>)",
+        r"(<sub>\s*)([^<\s&]+)(\s*(?:&nbsp;)?·(?:&nbsp;)?\s*XR1710G 整包"
+        r"\s*(?:&nbsp;)?·(?:&nbsp;)?\s*)([0-9.]+\s*MiB)([^<]*</sub>)",
         lambda match: (
             f"{match.group(1)}{tag}{match.group(3)}{size_mib}{match.group(5)}"
         ),
@@ -127,6 +128,13 @@ def render_files(readme, svg, repo, tag, asset_name, size, sha256):
         lambda match: f"{match.group(1)}{asset_name}{match.group(2)}",
         readme_updated,
         "firmware file name",
+        count=1,
+    )
+    readme_updated = required_sub(
+        r"(\*\*文件\*\*\s*`[^`]+`\s*[（(])[0-9,]+\s*B([）)])",
+        lambda match: f"{match.group(1)}{size:,} B{match.group(2)}",
+        readme_updated,
+        "firmware byte size",
         count=1,
     )
     readme_updated = required_sub(
