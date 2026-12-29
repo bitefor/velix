@@ -1,12 +1,12 @@
 {
-  "tag": "v1306h208",
-  "version": "v1306h208",
-  "asset": "xr1710g-velix-v1306h208.itb",
-  "file": "xr1710g-velix-v1306h208.itb",
+  "tag": "v1306h211",
+  "version": "v1306h211",
+  "asset": "xr1710g-velix-v1306h211.itb",
+  "file": "xr1710g-velix-v1306h211.itb",
   "config_policy": "choice",
-  "url": "https://github.com/bitefor/velix/releases/download/v1306h208/xr1710g-velix-v1306h208.itb",
-  "size": 78643811,
-  "sha256": "c1a7646e784b3e29e05e121f260028ac9bcf83123576613cc133c206070d9379",
+  "url": "https://github.com/bitefor/velix/releases/download/v1306h211/xr1710g-velix-v1306h211.itb",
+  "size": 78844515,
+  "sha256": "c81c1ac5d35f7b12d22ffdf0c634ff5b297f14d273cde9e1947a0de5fcdb1793",
   "keyid": "velix-rel-3",
-  "notes": "VELIX v1306h208（XR1710G 整包） 更新范围：GitHub 上一个发布版本 v1306h201 → v1306h208（不包含 v1306h201 自身更新说明） Wi‑Fi 与射频 升级 mt76-next 至 8ff5a5a1（约 606 个上游提交），并切换到基于 OpenWrt r39823 的 backports-7.2；保留 Velix 的 NPU、T1 频谱、EHT rate-control 与 WED 定制。 补回 cfg80211 valid_rule() 数据库边界检查，修正 600-mac80211-allow-vht-on-2g 的判断表达式，避免畸形 regulatory.db 越界读取及 2.4G VHT 判断错误。 集成 MT7996 WM 固件 4 项 overlay：dpd_restore_fix（修复 5G EHT160 / 6G EHT320 的 DPD/PA LUT 恢复异常导致的吞吐骤降）、bf_muru、rro_ba_fix、pp_ctrl_guard；固件体积不变，不增加路由器 CPU 开销。 合入 yyh 相关修复：未打孔信道不再被强制 preamble puncturing（force_bitmap_ctrl）、2.4/5/6 GHz legacy rate mask、320 MHz 下 160 MHz 对端 BF 维度、双 PPE MTU 与 GDM2 loopback 槽位；保留 Velix 的 PPPoE/VLAN MTU 聚合逻辑。 修复 NPU RX DSA 口识别、RX refill ring 发布顺序、DMA descriptor 初始化与 completion 处理，提升 AP/桥接场景硬件卸载稳定性。 网络、DDNS 与 WireGuard 国内 DDNS：修复 IPv6 接口名解析（去除 @ifN）、脚本权限及阿里云/Cloudflare/华为云成功响应匹配；Oray/3322 不再误选不支持的 IPv6 记录类型。 WireGuard：PPPoE/双 WAN 场景正确获取公网 IPv4 并生成 SNAT/MASQUERADE 规则；服务器端点优先使用 LAN 地址；保留服务器对端回程路由；新增 AllowedIPs 预设（仅内网、全局 IPv4、IPv4+IPv6）；默认地址统一为 10.6.0.x。 内核、模块与系统 同步上游软件包更新：curl/OpenSSL/dropbear/DDNS、wpad/hostapd、iwinfo、usteer、wifi-scripts、wireless-regdb 及 CA 证书；补充 Airoha PCS 校验与 NCT7802 温控通道 DTS。 以当前 6.18.68 vmlinux 为基准重新编译全部 254 个内核/外置…"
+  "notes": "VELIX v1306h211（XR1710G 整包） 更新范围：GitHub 上一个发布版本 v1306h208 → v1306h211（不包含 v1306h208 自身更新说明） 本版本合并了 v1306h209、v1306h210、v1306h211 的全部更新与修复。请使用 v1306h211；v1306h210 因整包超出设备真实 fit 卷容量，已作废，请勿使用。 关键固件与升级修复 修复 v1306h210 刷入后仍显示 v1306h209 的问题：设备 UBI fit 静态卷实际容量为 621 × 126,976 = 78,852,096 B，h210 整包 78,852,707 B 超出 611 字节，导致写入未生效。 h211 将构建容量限制改为设备真实上限 78,852,096 B，并启用 squashfs -no-exports 裁剪；最终整包为 78,844,515 B，剩余 7,581 B，可通过 fit 卷写入。 修复页面 bundle 排除清单误删共享静态资源的问题：保留 jquery.js、form.js、general.js、popup.js、validator.js 及公共 CSS 等 19 个跨页面资源，解决一般设置 / 专业设置页面显示“请稍候，处理中...”及黄色警告、$ is not defined 等错误。 为 Dashboard bundle 增加 data-vx-provides 声明，并由 vx-nav-router.js 识别已加载的公共脚本，避免 SPA 切页时重复执行 jQuery / 公共脚本和重复声明错误；同时修正 bundle 标签属性拼接格式。 导航与界面 修复刷新或 SPA 切页后，“一般设置 / 专业设置”菜单回退为旧样式、丢失图标和顺序的问题；页面样式按与整页刷新一致的优先级加载。 恢复并固定一般设置 8 项、专业设置 12 项的菜单排序与图标显示。 优化仪表板加载与 CPU / 实时数据快照读取；修复设备识别、设备图标匹配及终端图标展示问题。 修复 vx-ip-sheet 本地链路城市显示、聚焦按钮无效及主题样式问题；补充 Honk / OpenClash / PassWall 状态入口。 广告拦截页增加公司 / 类别归属、缓存命中与拦截解释展示；不改变 DNS 解析、匹配与缓存逻辑，不新增后台进程或轮询。 修复 WiFi_Insight 页面样式细节与 Wi-Fi 无线侦测扫描结果问题。 改善 Tools_RGB 页面开关 / 灯效响应，并补充参数校验与并发保护。 系统与服务 修复 vxflow_acct 自愈命令匹配到自身 shell，导致流量采集进程无法自动启动的问题；补充开机启动链接、角色同步与旧配置迁移。 修复 VDSE 关闭或 OpenClash 互斥关闭时仍误报告警的…"
 }
