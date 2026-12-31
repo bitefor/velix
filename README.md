@@ -9,7 +9,7 @@
 
 <p align="center">
   <strong>XR1710G 的第三方固件。</strong><br>
-  Wi‑Fi 7 · 设备识别 · 流量统计 · 广告拦截 · NAS 协同
+  Wi‑Fi 7 · 设备识别 · 流量统计 · 广告拦截 · NAS 协同 · 安卓 App
 </p>
 
 <p align="center">
@@ -19,7 +19,7 @@
   <a href="https://github.com/bitefor/velix/releases/latest">
     <img src="https://img.shields.io/badge/XR1710G-Wi--Fi%207%20BE19000-111827?style=flat-square" alt="XR1710G Wi-Fi 7 BE19000">
   </a>
-  <img src="https://img.shields.io/badge/Linux-6.18.68-374151?style=flat-square" alt="Linux 6.18.68">
+  <img src="https://img.shields.io/badge/Linux-6.18.71-374151?style=flat-square" alt="Linux 6.18.71">
   <img src="https://img.shields.io/badge/双-10GbE-f97316?style=flat-square" alt="双 10GbE">
 </p>
 
@@ -37,6 +37,7 @@
   <sub>
     <a href="#overview">仪表板</a> · <a href="#ip">IP 连接</a> · <a href="#wifi">Wi‑Fi</a> ·
     <a href="#traffic">流量</a> · <a href="#security">安全</a> · <a href="#proxy">代理与 VPN</a> ·
+    <a href="#app">安卓 App</a> · <a href="#nashub">飞牛 NAS</a> ·
     <a href="#features">全部功能</a> · <a href="#download">下载</a>
   </sub>
 </p>
@@ -60,9 +61,9 @@
 | **无线** | Wi‑Fi 7 三频 BE19000 · 2.4 / 5 / 6 GHz · 160 / 320 MHz · MLO |
 | **有线** | 双 10GbE + 双 1GbE |
 | **内存 / 存储** | 2 GiB RAM · 512 MiB SPI‑NAND |
-| **系统** | VELIX · Linux 6.18.68 |
+| **系统** | VELIX · Linux 6.18.71 |
 
-设备识别库：3,558 条型号、6,214 条别名、351 个品牌。结合 DHCP、mDNS、UPnP 给每台设备标品牌和型号，并显示识别依据和置信度。图标可按设备指定，也可上传自定义图标。
+设备识别与图标库：1,253 个品牌、25,599 个型号、23 个设备类型，支持中文品牌名/别名与 Windows、iOS、Linux、鸿蒙等系统检索。结合 DHCP、mDNS、UPnP、LLDP 与本地指纹给每台设备标品牌和型号，并显示识别依据和置信度。真机图标按设备类型分包、按需下载（不占固件体积），也可为单台设备指定或上传自定义图标。
 
 <p align="center">
   <img src="assets/readme/dashboard-real-day.jpg" width="100%" alt="VELIX 仪表板真实运行截图（浅色，已脱敏）">
@@ -196,6 +197,42 @@ VPN：WireGuard、OpenVPN、IPsec、PPTP 服务端与客户端，VPN Fusion 按�
 
 > 待补真实截图：软件中心页。
 
+<a name="kernel"></a>
+## 内核与系统底座
+
+当前版本升级到 **Linux 6.18.71**（OpenWrt SNAPSHOT r39898 基线）：内核、backports 7.2（`cfg80211` / `mac80211` / `compat`）、`mt76`（T1/NPU 与回退模块）、`gpio-button-hotplug`、`nft_fullcone` 全量重编；合入上游 DSA ageing time 修复（`c8cda1bec9`），NPU/PPE 保持原厂 `0.1111` 的 init/stop/SER/queue/DMA/IRQ 生命周期语义。用户态同步对齐：netifd `58202c3`、ucode 20261009、libubox / libubus、wpad-mesh-openssl 2026.12.03、uhttpd-mod-ucode 2026.11.05。
+
+- APK 数据库、包清单与 161 个 kmod 元数据同步迁移到 6.18.71；软件中心、Honk、OpenClash、PassWall 按运行时 `uname -r` 动态适配
+- `firewall4` 合并上游 2026.12.29 版本，默认加入 IPv6 ping 超限 DROP 规则，并修复 DSA conduit 递归
+- 系统身份统一为 `Velix XR1710G`：`ubus call system board`、`/etc/os-release`、UPnP 广播与第三方 OpenWrt 管理 App 均显示 VELIX 信息，不再显示 ASUSWRT-Merlin
+- 系统信息页显示真实固件构建号与 U-Boot 版本；诊断包改名 `velix-diag.tar.gz`
+- 健康报告新增网络延迟、外网暴露检测、SSH 安全与增强 NAT 检测，打开时复用诊断缓存，不新增轮询
+
+<a name="app"></a>
+## 安卓管理 App
+
+随 Release 提供 `VELIX-router-1.7.2-dev.apk`（开发测试版，包名 `com.velix.router`）。
+
+- 原生连接页：输入地址或自动探测网关，固件身份签名验证通过后才进入登录页；旧固件缺少身份接口时明确提示升级
+- 固件内置身份接口 `GET /cgi-bin/velix-app-identity?nonce=<64位十六进制>`：RSA-SHA256 签名挑战载荷，协议 `velix.router.identity.v1`，仅允许 GET/HEAD，返回 `application/vnd.velix.identity+text`
+- 登录使用一次性 nonce + `SHA-256(user:nonce:password:cnonce)` 摘要，密码不写入偏好设置；写操作由原生桥附加会话 Cookie 与双 CSRF 令牌
+- 底部导航：总览 / 网络 / 在线终端 / 流量 / 无线 / 安全 / 系统 / 工具；24 个分组、111 个真实固件页面入口可搜索
+- 36 点本地历史、Chart.js 曲线、明暗主题、卡片透明度、IndexedDB 流量历史、离线 OUI 库；复杂硬件配置交由已验证 origin 的固件页面执行
+- 前端静态资源全部本地打包，不依赖外网 CDN
+
+> 当前 APK 与固件身份密钥均为开发测试用途，仅用于内部测试；量产需替换为每台设备独立的工厂证书/密钥。测试版需要 v1306h227 或更新固件。下载见下方「下载」章节。
+
+<a name="nashub"></a>
+## 飞牛 NAS 插件（VelixNasHub）
+
+飞牛 fnOS 侧的路由器协同与外设编排中心，随 Release 提供 `VelixNasHub.fpk`（v2.0.1，需要 fnOS ≥ 1.1.3100 与 `python312`）。**可选组件，按需下载使用；不安装不影响路由器功能。**
+
+- 一键配对 Velix 路由器，把 DNS、测速、AI、自动化、观测、MQTT、TLS、备份、日志/NetFlow 等重负载留在 NAS 上，不增加路由器常驻轮询；路由器保留直连回退
+- Liquid Glass 风格界面，应用图标、页面 Logo、favicon 与字标统一为路由器侧 VELIX 品牌资产
+- 容器模板：Unbound + AdGuard 递归 DNS、LibreSpeed + Speedtest Tracker、Open WebUI + Ollama、Home Assistant + n8n/Node-RED、Gatus / SmokePing、Mosquitto（强制密码文件）、Caddy / step-ca、Restic REST、syslog / NetFlow 收集器、NAS 静态规则包、固定快照 APK 镜像源
+- 外设目录另含 Uptime Kuma、Netdata、Gotify、Homepage、Mihomo、Vaultwarden、Jellyfin、OpenList、Syncthing、qBittorrent 等
+- 默认不启动重容器，所有模板通过 Compose 安全校验；不改动路由器 Wi‑Fi、管理员账号与 Mesh 默认设计
+
 <a name="features"></a>
 ## 全部功能
 
@@ -223,7 +260,8 @@ VPN：WireGuard、OpenVPN、IPsec、PPTP 服务端与客户端，VPN Fusion 按�
 - 三个拓扑图：仪表板卡、详情弹窗、StarsMesh
 - 流量管家：实时速率、设备与应用排行、历史趋势、深洞察
 - 空间感知：覆盖热力图、空间活动、信道体检、频谱
-- 设备识别与图标管理；深色 / 浅色双模式；移动端适配
+- 设备图标管理：1,253 个品牌、25,599 个型号、23 个设备类型；真机图标包按需下载、自定义上传与自动匹配
+- 设备识别（DHCP / mDNS / UPnP / LLDP / 指纹）；深色 / 浅色双模式；移动端适配
 
 </details>
 
@@ -247,6 +285,8 @@ VPN：WireGuard、OpenVPN、IPsec、PPTP 服务端与客户端，VPN Fusion 按�
 
 - AI 操作台、AI 设备识别
 - NAS Hub 协同与自动回退；WOL、强制门户
+- 安卓管理 App（开发测试版）与固件签名身份接口；飞牛 fnOS 插件 VelixNasHub（可选，按需下载使用）
+- Linux 6.18.71 内核；系统身份 Velix XR1710G；健康报告新增延迟、外网暴露、SSH 安全与 NAT 检测
 - 插件中心、终端、NPU 工具、测速、日志诊断、定时任务、RGB 灯效、配置同步
 - 在线 OTA、整包升级、配置备份与回滚
 - WebSocket 单订阅更新，页面隐藏时暂停
@@ -268,7 +308,7 @@ flowchart LR
 ## 下载
 
 <p align="center">
-  <sub>v1306h227 · XR1710G 整包 · 73.5 MiB · Linux 6.18.68</sub>
+  <sub>v1306h227 · XR1710G 整包 · 73.5 MiB · Linux 6.18.71</sub>
 </p>
 
 <p align="center">
@@ -296,11 +336,19 @@ flowchart LR
 
 **升级**
 
-- v1306h107 及以上：在线 OTA，或在「固件升级」页手动上传整包，保留配置。
-- 升级前先备份配置。回退用上一版已验证整包。
+- v1306h107 及以上：在线 OTA（`ota/latest.json` 已同步到 v1306h227 并附 Ed25519 签名），或在「固件升级」页手动上传整包，保留配置。
+- v1306h168 用户可直接通过在线 OTA 升级到 v1306h227。
+- 升级前先备份配置。回退请使用上一已验证整包；内核与模块必须与固件配套，不能单独回退。
 - 首次使用立即改管理员密码和 Wi‑Fi 密码。
 
 </details>
+
+**同版本可选组件**
+
+| 组件 | 文件 | 大小 | SHA‑256 |
+|---|---|---|---|
+| 安卓版路由器管理 App（开发测试版） | [`VELIX-router-1.7.2-dev.apk`](https://github.com/bitefor/velix/releases/download/v1306h227/VELIX-router-1.7.2-dev.apk) | 42,509,908 B | `f8e0df018a1c7d9313ff33134c49917e341b776035c19a444a488e18fa895800` |
+| 飞牛 fnOS 插件（可选，按需下载使用） | [`VelixNasHub.fpk`](https://github.com/bitefor/velix/releases/download/v1306h227/VelixNasHub.fpk) | 216,653 B | `d0f0e64dd8b90d5629fd231ff39cb093f0e77063f7639706f8e7ad9026574585` |
 
 <br>
 
