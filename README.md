@@ -347,7 +347,7 @@ flowchart LR
 
 | 组件 | 文件 | 大小 | SHA‑256 |
 |---|---|---|---|
-| 安卓版路由器管理 App（开发测试版） | [`VELIX-router-1.7.2-dev.apk`](https://github.com/bitefor/velix/releases/download/v1306h227/VELIX-router-1.7.2-dev.apk) | 42,509,908 B | `f8e0df018a1c7d9313ff33134c49917e341b776035c19a444a488e18fa895800` |
+| 安卓版路由器管理 App（开发测试版） | [`VELIX-router-1.7.2-dev.apk`](https://github.com/bitefor/velix/releases/download/v1306h227/VELIX-router-1.7.2-dev.apk) | 42,509,908 B | `57cd7e75b960567cc02d93f84451df391b59f38203de94266d9f463d2735b941` |
 | 飞牛 fnOS 插件（可选，按需下载使用） | [`VelixNasHub.fpk`](https://github.com/bitefor/velix/releases/download/v1306h227/VelixNasHub.fpk) | 216,653 B | `d0f0e64dd8b90d5629fd231ff39cb093f0e77063f7639706f8e7ad9026574585` |
 
 <br>
