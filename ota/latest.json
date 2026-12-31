@@ -1,12 +1,12 @@
 {
-  "tag": "v1306h211",
-  "version": "v1306h211",
-  "asset": "xr1710g-velix-v1306h211.itb",
-  "file": "xr1710g-velix-v1306h211.itb",
+  "tag": "v1306h227",
+  "version": "v1306h227",
+  "asset": "xr1710g-velix-v1306h227.itb",
+  "file": "xr1710g-velix-v1306h227.itb",
   "config_policy": "choice",
-  "url": "https://github.com/bitefor/velix/releases/download/v1306h211/xr1710g-velix-v1306h211.itb",
-  "size": 78844515,
-  "sha256": "c81c1ac5d35f7b12d22ffdf0c634ff5b297f14d273cde9e1947a0de5fcdb1793",
+  "url": "https://github.com/bitefor/velix/releases/download/v1306h227/xr1710g-velix-v1306h227.itb",
+  "size": 77034083,
+  "sha256": "453f652355663e8ffe7cc146c3095170276c54304ecd951ab7554e3d5632b4a3",
   "keyid": "velix-rel-3",
-  "notes": "VELIX v1306h211（XR1710G 整包） 更新范围：GitHub 上一个发布版本 v1306h208 → v1306h211（不包含 v1306h208 自身更新说明） 本版本合并了 v1306h209、v1306h210、v1306h211 的全部更新与修复。请使用 v1306h211；v1306h210 因整包超出设备真实 fit 卷容量，已作废，请勿使用。 关键固件与升级修复 修复 v1306h210 刷入后仍显示 v1306h209 的问题：设备 UBI fit 静态卷实际容量为 621 × 126,976 = 78,852,096 B，h210 整包 78,852,707 B 超出 611 字节，导致写入未生效。 h211 将构建容量限制改为设备真实上限 78,852,096 B，并启用 squashfs -no-exports 裁剪；最终整包为 78,844,515 B，剩余 7,581 B，可通过 fit 卷写入。 修复页面 bundle 排除清单误删共享静态资源的问题：保留 jquery.js、form.js、general.js、popup.js、validator.js 及公共 CSS 等 19 个跨页面资源，解决一般设置 / 专业设置页面显示“请稍候，处理中...”及黄色警告、$ is not defined 等错误。 为 Dashboard bundle 增加 data-vx-provides 声明，并由 vx-nav-router.js 识别已加载的公共脚本，避免 SPA 切页时重复执行 jQuery / 公共脚本和重复声明错误；同时修正 bundle 标签属性拼接格式。 导航与界面 修复刷新或 SPA 切页后，“一般设置 / 专业设置”菜单回退为旧样式、丢失图标和顺序的问题；页面样式按与整页刷新一致的优先级加载。 恢复并固定一般设置 8 项、专业设置 12 项的菜单排序与图标显示。 优化仪表板加载与 CPU / 实时数据快照读取；修复设备识别、设备图标匹配及终端图标展示问题。 修复 vx-ip-sheet 本地链路城市显示、聚焦按钮无效及主题样式问题；补充 Honk / OpenClash / PassWall 状态入口。 广告拦截页增加公司 / 类别归属、缓存命中与拦截解释展示；不改变 DNS 解析、匹配与缓存逻辑，不新增后台进程或轮询。 修复 WiFi_Insight 页面样式细节与 Wi-Fi 无线侦测扫描结果问题。 改善 Tools_RGB 页面开关 / 灯效响应，并补充参数校验与并发保护。 系统与服务 修复 vxflow_acct 自愈命令匹配到自身 shell，导致流量采集进程无法自动启动的问题；补充开机启动链接、角色同步与旧配置迁移。 修复 VDSE 关闭或 OpenClash 互斥关闭时仍误报告警的…"
+  "notes": "VELIX v1306h227（XR1710G 整包） 更新范围：GitHub 上一个发布版本 v1306h211 → v1306h227（不包含 v1306h211 自身更新说明） 本版本汇总 v1306h211 之后的全部有效更新与修复。内核已升级到 Linux 6.18.71。本版本同时新增 安卓版路由器管理 App 与 飞牛 fnOS 插件 VelixNasHub（可选，按需下载使用）。 版本重点 内核升级到 Linux 6.18.71：全量重编内核与外部模块，适配 Wi‑Fi、NPU/PPE、DSA、Honk、OpenClash、PassWall 与软件中心。 新增安卓版路由器管理 App：VELIX-router-1.7.2-dev.apk，固件内置签名身份接口 /cgi-bin/velix-app-identity，APP 验签通过后才进入登录页。 新增飞牛 NAS 插件：VelixNasHub.fpk（v2.0.1），在飞牛 fnOS 上按需部署 DNS、测速、AI、自动化、观测、MQTT、TLS、备份、日志/NetFlow、静态规则包与 APK 镜像源。该插件为可选组件，可根据需要下载使用，不安装不影响路由器功能。 设备图标与识别增强：设备图标库扩充到 1,253 个品牌、25,599 个型号、23 个设备类型；改进机型匹配准确率与图标管理页/选择器加载速度。 系统身份与健康检测：系统信息、第三方 OpenWrt 管理 App、UPnP 广播统一显示 Velix XR1710G；诊断包改名 velix-diag.tar.gz；健康报告新增延迟、外网暴露检测、SSH 安全与增强 NAT 检测。 内核与驱动 内核升级到 Linux 6.18.71（OpenWrt SNAPSHOT r39898 基线），全量重编；vmlinux 保留 .BTF / .BTF_ids，vermagic 为 6.18.71 SMP mod_unload aarch64。 backports 7.2（compat、cfg80211、mac80211）针对 6.18.71 重建；mt76 T1/NPU 版与非 T1 回滚模块（mt7996e.orig.ko.disabled）重建，并适配 6.18.71 的 PPE 回调签名；gpio-button-hotplug、nft_fullcone 重建。 模块命名与加载随内核更新：xor-neon.ko → xor-neon-arm64.ko；模块侧裁剪 .BTF 以规避 6.18.71 的 BTF 加载校验失败（vmlinux 仍保留 BTF），实机 237 个模块加载正常，无 BTF 校验失败。 内核合入上游 DSA ageing time 修复（c8cda1bec9 对应的 722-01 / 722-02 backpo…"
 }
