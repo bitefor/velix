@@ -204,7 +204,7 @@ VPN：WireGuard、OpenVPN、IPsec、PPTP 服务端与客户端，VPN Fusion 按�
 
 - APK 数据库、包清单与 161 个 kmod 元数据同步迁移到 6.18.71；软件中心、Honk、OpenClash、PassWall 按运行时 `uname -r` 动态适配
 - `firewall4` 合并上游 2026.12.29 版本，默认加入 IPv6 ping 超限 DROP 规则，并修复 DSA conduit 递归
-- 系统身份统一为 `Velix XR1710G`：`ubus call system board`、`/etc/os-release`、UPnP 广播与第三方 OpenWrt 管理 App 均显示 VELIX 信息，不再显示 ASUSWRT-Merlin
+- 系统身份统一为 `Velix XR1710G`：`ubus call system board`、`/etc/os-release`、UPnP 广播与第三方 OpenWrt 管理 App 均显示 VELIX 信息。
 - 系统信息页显示真实固件构建号与 U-Boot 版本；诊断包改名 `velix-diag.tar.gz`
 - 健康报告新增网络延迟、外网暴露检测、SSH 安全与增强 NAT 检测，打开时复用诊断缓存，不新增轮询
 
